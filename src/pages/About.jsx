@@ -4,7 +4,6 @@ import { ArrowRight } from 'lucide-react';
 import { img } from '@/lib/img';
 
 const IMG_APPROACH   = img('286291962_generated_image.jpg');
-const IMG_PHILOSOPHY = img('ec0506317_generated_image.jpg');
 const IMG_COLLECTION = img('71c40913b_generated_image.jpg');
 
 const CURATED_ITEMS = [
@@ -104,30 +103,6 @@ export default function About() {
         </div>
       </section>
 
-      {/* ── Our Approach ── */}
-      <section className="max-w-[1440px] mx-auto px-6 md:px-12 py-16 md:py-24">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-16 items-center">
-          <motion.div {...fade(0.1)} className="md:col-span-5 md:order-1 flex flex-col justify-center">
-            <span className="font-body text-[11px] tracking-[0.2em] text-muted-foreground uppercase block mb-6">
-              [03] Our Approach
-            </span>
-            <h2 className="font-heading text-3xl md:text-4xl font-normal tracking-[0.03em] leading-[1.25] mb-6">
-              Curated with Intention,<br />Selected for Excellence
-            </h2>
-            <div className="w-10 h-px bg-secondary mb-6" />
-            <p className="font-body text-sm text-foreground/75 leading-[1.9] mb-4">
-              Every material in our showroom passes through a rigorous curation process — one that considers beauty, durability, origin, and architectural intent. We represent only the finest Italian manufacturers and global ateliers whose commitment to craft mirrors our own.
-            </p>
-            <p className="font-body text-sm text-foreground/75 leading-[1.9]">
-              Our role is not simply to supply surfaces. We collaborate with architects, designers, and developers to find materials that define a space — materials that carry meaning, invite touch, and endure beautifully over time.
-            </p>
-          </motion.div>
-          <motion.div {...fade()} className="md:col-span-7 md:order-2 relative overflow-hidden aspect-[16/10]">
-            <img src={IMG_PHILOSOPHY} alt="Luxury design philosophy" className="w-full h-full object-cover" />
-          </motion.div>
-        </div>
-      </section>
-
       {/* ── Experience the Collection ── */}
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
@@ -137,7 +112,7 @@ export default function About() {
         <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12 py-24 md:py-36">
           <motion.div {...fade()} className="max-w-2xl">
             <span className="font-body text-[11px] tracking-[0.2em] uppercase text-white/40 block mb-6">
-              [04] Experience the Collection
+              [03] Experience the Collection
             </span>
             <h2 className="font-heading text-4xl md:text-6xl font-light text-white tracking-[0.04em] leading-[1.1] mb-8">
               Explore Materials

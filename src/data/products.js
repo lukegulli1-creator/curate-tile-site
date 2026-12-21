@@ -47,56 +47,112 @@ export const PRODUCTS = [
     "featured": false
   },
   {
-    "id": "statuario-venato",
-    "title": "Statuario Venato",
+    "id": "etoile-renoir",
+    "title": "Étoile Renoir",
     "category": "Slabs",
-    "description": "Book-matched porcelain slab with dramatic grey veining on a luminous white background. Inspired by the finest Italian Statuario marble.",
-    "image": "/images/site/fc8034126_generated_b1737cb9.jpg",
-    "finish": "Polished",
-    "dimensions": "160 x 320 cm",
-    "thickness": "12mm",
+    "description": "Marble-inspired porcelain slab with bold charcoal veining sweeping across a soft white ground.",
+    "image": "/images/client/products/etoile-renoir-slab.jpg",
+    "hero": "/images/site/d20931a7c_FlorimEtoileRenoirGlossy.jpg",
+    "gallery": [
+      "/images/site/d20931a7c_FlorimEtoileRenoirGlossy.jpg",
+      "/images/client/products/etoile-renoir-face-a.jpg",
+      "/images/client/products/etoile-renoir-face-b.jpg"
+    ],
+    "finish": "Glossy · Matte",
+    "dimensions": "47¼\" x 110¼\" · 47¼\" x 94½\" · 47¼\" x 47¼\" · 23⅝\" x 47¼\"",
+    "thickness": "¼\" (6mm)",
     "origin": "Italy",
-    "collection": "Grande Collezione",
     "featured": true
   },
   {
-    "id": "calacatta-oro",
-    "title": "Calacatta Oro",
+    "id": "breach",
+    "title": "Breach",
     "category": "Slabs",
-    "description": "Warm golden veining against a creamy white base — the epitome of Italian luxury in engineered porcelain.",
-    "image": "/images/site/fc8034126_generated_b1737cb9.jpg",
-    "finish": "Matte",
-    "dimensions": "160 x 320 cm",
-    "thickness": "12mm",
+    "description": "Marble-inspired porcelain slab with fine black veins on a warm white ground — graphic and striking.",
+    "image": "/images/client/products/breach-slab.jpg",
+    "hero": "/images/site/e4d3b0fc2_FlorimBreachMatte.webp",
+    "gallery": [
+      "/images/site/e4d3b0fc2_FlorimBreachMatte.webp",
+      "/images/client/products/breach-face-a.jpg",
+      "/images/client/products/breach-face-b.jpg"
+    ],
+    "finish": "Matte · Glossy",
+    "dimensions": "63\" x 126\" · 47¼\" x 110¼\" · 47¼\" x 94½\" · 47¼\" x 47¼\" · 23⅝\" x 47¼\"",
+    "thickness": "¼\" (6mm)",
     "origin": "Italy",
-    "collection": "Grande Collezione",
     "featured": true
   },
   {
-    "id": "noir-absolu",
-    "title": "Noir Absolu",
+    "id": "cloudy-white",
+    "title": "Cloudy White",
     "category": "Slabs",
-    "description": "Deep black porcelain slab with subtle white veining. A bold statement for contemporary interiors.",
-    "image": "/images/site/fc8034126_generated_b1737cb9.jpg",
-    "finish": "Honed",
-    "dimensions": "120 x 260 cm",
-    "thickness": "6mm",
+    "description": "Onyx-inspired porcelain slab in soft cream with gentle, cloud-like veining.",
+    "image": "/images/client/products/cloudy-white-slab.jpg",
+    "hero": "/images/site/bb2751ed6_FlorimCloudyWhite.jpg",
+    "gallery": [
+      "/images/site/bb2751ed6_FlorimCloudyWhite.jpg",
+      "/images/client/products/cloudy-white-face-a.jpg",
+      "/images/client/products/cloudy-white-face-b.jpg"
+    ],
+    "finish": "Glossy",
+    "dimensions": "47¼\" x 110¼\" · 47¼\" x 94½\" · 47¼\" x 47¼\" · 23⅝\" x 47¼\"",
+    "thickness": "¼\" (6mm)",
     "origin": "Italy",
-    "collection": "Nero Series",
-    "featured": false
+    "featured": true
   },
   {
-    "id": "pietra-grey",
-    "title": "Pietra Grey",
+    "id": "rice-yamuna",
+    "title": "Rice Yamuna",
     "category": "Slabs",
-    "description": "Inspired by Persian marble with layered grey tones and fine white veining.",
-    "image": "/images/site/fc8034126_generated_b1737cb9.jpg",
-    "finish": "Matte",
-    "dimensions": "160 x 320 cm",
-    "thickness": "12mm",
+    "description": "Marble-inspired porcelain slab in pale grey and blush with fine diagonal veining.",
+    "image": "/images/client/products/rice-yamuna-slab.jpg",
+    "hero": "/images/site/e68217164_FlorimRiceYamunaMatteSilkMokaYamunaMatte.webp",
+    "gallery": [
+      "/images/site/e68217164_FlorimRiceYamunaMatteSilkMokaYamunaMatte.webp",
+      "/images/client/products/rice-yamuna-face-a.jpg",
+      "/images/client/products/rice-yamuna-face-b.jpg"
+    ],
+    "finish": "Glossy · Matte Silk",
+    "dimensions": "47¼\" x 110¼\" · 47¼\" x 47¼\" · 23⅝\" x 47¼\"",
+    "thickness": "¼\" (6mm)",
     "origin": "Italy",
-    "collection": "Stone Heritage",
-    "featured": false
+    "featured": true
+  },
+  {
+    "id": "almond",
+    "title": "Almond",
+    "category": "Slabs",
+    "description": "Onyx-inspired porcelain slab with warm, flowing bands of honey and cream.",
+    "image": "/images/client/products/almond-slab.jpg",
+    "hero": "/images/site/1edfd6348_FlorimAlmondGlossyCaramelGlossy.jpg",
+    "gallery": [
+      "/images/site/1edfd6348_FlorimAlmondGlossyCaramelGlossy.jpg",
+      "/images/client/products/almond-face-a.jpg",
+      "/images/client/products/almond-face-b.jpg"
+    ],
+    "finish": "Glossy",
+    "dimensions": "47¼\" x 110¼\"",
+    "thickness": "¼\" (6mm)",
+    "origin": "Italy",
+    "featured": true
+  },
+  {
+    "id": "heritage-emerald",
+    "title": "Heritage Emerald",
+    "category": "Slabs",
+    "description": "Marble-inspired porcelain slab in deep forest green with fine white and copper veining.",
+    "image": "/images/client/products/heritage-emerald-slab.jpg",
+    "hero": "/images/client/living-heritage-emerald-glossy-heritage-cloud-glossy-png.jpg",
+    "gallery": [
+      "/images/client/living-heritage-emerald-glossy-heritage-cloud-glossy-png.jpg",
+      "/images/client/products/heritage-emerald-face-a.jpg",
+      "/images/client/products/heritage-emerald-face-b.jpg"
+    ],
+    "finish": "Glossy · Matte Silk",
+    "dimensions": "47¼\" x 110¼\" · 47¼\" x 94½\" · 47¼\" x 47¼\" · 23⅝\" x 47¼\"",
+    "thickness": "¼\" (6mm)",
+    "origin": "Italy",
+    "featured": true
   },
   {
     "id": "travertino-classico",
@@ -148,7 +204,7 @@ export const PRODUCTS = [
     "thickness": "4mm",
     "origin": "Italy — Ravenna",
     "collection": "Sicis Orientale",
-    "featured": true
+    "featured": false
   },
   {
     "id": "sicis-waterglass",
@@ -210,7 +266,7 @@ export const PRODUCTS = [
     "dimensions": "Ø 45 cm",
     "origin": "Italy — Murano",
     "collection": "Luce Artisan",
-    "featured": true
+    "featured": false
   },
   {
     "id": "pietra-console",

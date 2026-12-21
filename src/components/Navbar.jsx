@@ -1,6 +1,8 @@
 import { useState, useEffect, useRef } from 'react';
 import ProductsMegaMenu from './ProductsMegaMenu';
 import GalleryMegaMenu from './GalleryMegaMenu';
+
+const LOGO_MARK = '/images/site/logo-mark-dark.png';
 import InsightsEventsMegaMenu from './InsightsEventsMegaMenu';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, ChevronDown } from 'lucide-react';
@@ -173,6 +175,14 @@ export default function Navbar() {
       >
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 flex items-center justify-between h-20 md:h-[120px]">
           <Link to="/" className="flex items-center gap-3">
+            <span
+              aria-hidden="true"
+              className="block w-8 h-7 md:w-10 md:h-9 bg-current"
+              style={{
+                WebkitMask: `url(${LOGO_MARK}) center / contain no-repeat`,
+                mask: `url(${LOGO_MARK}) center / contain no-repeat`,
+              }}
+            />
             <span className="font-heading text-xl md:text-2xl tracking-[0.15em] uppercase font-bold">
               Curate Tile
             </span>
