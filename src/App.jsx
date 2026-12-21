@@ -13,6 +13,7 @@ import FocalWalls from './pages/gallery/FocalWalls';
 import OutdoorSpaces from './pages/gallery/OutdoorSpaces';
 import CommercialSpaces from './pages/gallery/CommercialSpaces';
 import Bedrooms from './pages/gallery/Bedrooms';
+import LivingSpaces from './pages/gallery/LivingSpaces';
 import PoolApplications from './pages/gallery/PoolApplications';
 import Showcase from './pages/insights/Showcase';
 import Events from './pages/insights/Events';
@@ -33,6 +34,7 @@ export default function App() {
           <Route path="/gallery/kitchens" element={<Kitchens />} />
           <Route path="/gallery/bathrooms" element={<Bathrooms />} />
           <Route path="/gallery/bedrooms" element={<Bedrooms />} />
+          <Route path="/gallery/living-spaces" element={<LivingSpaces />} />
           <Route path="/gallery/statement-walls" element={<FocalWalls />} />
           <Route path="/gallery/focal-walls" element={<FocalWalls />} />
           <Route path="/gallery/pool-applications" element={<PoolApplications />} />

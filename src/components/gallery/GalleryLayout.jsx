@@ -113,7 +113,7 @@ export default function GalleryLayout({ title, subtitle, images }) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className={`overflow-hidden cursor-pointer border border-secondary/50 group ${i % 5 === 0 ? 'col-span-2 aspect-[16/9]' : 'aspect-[4/5]'}`}
+            className={`overflow-hidden cursor-pointer border border-secondary/50 group ${i % 5 === 0 || (i === images.length - 1 && i % 5 % 2 === 1) ? 'col-span-2 aspect-[16/9]' : 'aspect-[4/5]'}`}
             onClick={() => setLightboxIndex(i)}
           >
             <img src={img.src} alt={img.alt} loading="lazy" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
