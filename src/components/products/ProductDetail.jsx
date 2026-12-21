@@ -13,7 +13,7 @@ const specs = (product) => [
 
 export default function ProductDetail({ product, onClose }) {
   const specList = specs(product);
-  const photos = [product.image, ...(product.gallery || [])].filter(Boolean);
+  const photos = [...new Set([product.image, ...(product.gallery || [])].filter(Boolean))];
   const [activePhoto, setActivePhoto] = useState(0);
 
   useEffect(() => {

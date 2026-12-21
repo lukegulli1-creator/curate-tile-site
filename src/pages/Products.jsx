@@ -19,7 +19,9 @@ export default function Products() {
   const products =
     activeCategory === 'All'
       ? visibleProducts
-      : visibleProducts.filter((p) => p.category === activeCategory);
+      : visibleProducts.filter((p) => p.category === activeCategory || (p.alsoIn || []).includes(activeCategory));
+  // A product can show a different card photo in another category (e.g. its slab photo under Slabs).
+  const shown = products.map((p) => (p.categoryImage?.[activeCategory] ? { ...p, image: p.categoryImage[activeCategory] } : p));
 
   // Slideshow: products marked "featured"; if none, the first few products.
   const featured = visibleProducts.filter((p) => p.featured && p.image);
@@ -64,7 +66,7 @@ export default function Products() {
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
-            {products.map((product, i) => (
+            {shown.map((product, i) => (
               <ProductCard key={product.id} product={product} index={i} />
             ))}
           </div>

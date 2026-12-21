@@ -6,14 +6,14 @@ const range = (prefix, nums, alt) => nums.map((n) => client(n === 1 ? prefix : `
 const nums = (a, b, skip = []) => Array.from({ length: b - a + 1 }, (_, i) => a + i).filter((n) => !skip.includes(n));
 
 export const BATHROOMS = [
+  client('bathrooms-gem-glass-0872', 'Glass bathtub against a book-matched onyx wall'),
   { src: B44 + 'd20931a7c_FlorimEtoileRenoirGlossy.jpg', alt: 'Florim Etoile Renoir Glossy — freestanding bath' },
+  client('bathrooms-gem-glass-green', 'Backlit green Gem Glass bath, shower and vanity'),
+  client('bathrooms-gem-glass-0871', 'Blue glass bathtub with stone-look wall and vanity'),
+  client('bathrooms-23', 'Marquinia Classico Polished — black floor and vanity'),
+  client('bathrooms-gem-glass-0868', 'Backlit blue Gem Glass round bathtub'),
   client('bathrooms', 'Curate Tile bathroom — onyx double vanity'),
-  { src: B44 + 'b6add6178_FlorimSageGlossy.webp', alt: 'Florim Sage Glossy — grand onyx bathroom suite' },
-  client('bathrooms-16', 'Curate Tile bathroom — blue stone shower wall'),
-  client('bathrooms-12', 'Curate Tile bathroom — black tub against dramatic stone'),
-  { src: B44 + 'e4d3b0fc2_FlorimBreachMatte.webp', alt: 'Florim Breach Matte — black marble bathroom' },
-  client('bathrooms-11', 'Curate Tile bathroom — freestanding tub in travertine-look tile'),
-  client('bathrooms-24', 'Curate Tile bathroom — black marble vanity'),
+  client('bathrooms-24', 'Marquinia Classico Polished — black marble-look vanity'),
 ];
 
 export const COMMERCIAL = [
@@ -40,27 +40,34 @@ export const POOLS = [
 
 export const STATEMENT_WALLS = [
   { src: B44 + '68358b046_SicisGemGlassGrain.jpg', alt: 'Sicis Gem Glass Grain — dramatic marble bathroom wall' },
+  client('sicoro-focal-wall', 'Sicoro Breche Polished and Sicoro Poll Mat — dining room feature wall'),
   { src: B44 + '63dc4fa02_FlorimHeritageEmeraldGlossyHeritageCloudMatteSilk.webp', alt: 'Florim Heritage Emerald Glossy — green stone feature wall' },
   { src: B44 + '8c1e294d6_SicisGemGlassGalaxy.jpg', alt: 'Sicis Gem Glass Galaxy — blue glass panel outdoor' },
+  client('focal-wall-indo-steel', 'Indo Steel Mat — curved-line feature wall'),
   { src: B44 + 'c9571b7bc_FlorimEtoileSymphonieMatte.jpg', alt: 'Florim Etoile Symphonie Matte — marble focal wall with sofa' },
-  { src: B44 + '2b90492fd_SicisGemGlassVenezia.jpg', alt: 'Sicis Gem Glass Venezia — teal glass panel on yacht' },
   { src: B44 + 'c9fac8de2_SicisiPixCollectionMosaic.jpg', alt: 'Sicis iPix Collection Mosaic — library mural wall' },
   client('focal-walls', 'Curate Tile statement wall'),
 ];
 
 export const KITCHENS = [
-  { src: B44 + '132249d4f_FlorimAgedBronzeMatte.webp', alt: 'Florim Aged Bronze Matte — kitchen floor and island' },
+  client('kitchens-terra-tundra', 'Terra M Tundra Polished — kitchen counter and backsplash'),
+  client('kitchen-indo-steel', 'Indo Steel Mat — kitchen walls, island and floor'),
   { src: B44 + 'ba8fe97eb_FlorimForge02MatteCure04Matte.webp', alt: 'Florim Forge 02 Matte / Cure 04 Matte — sleek green kitchen island' },
+  client('kitchen-sen-grigio-fossil', 'Sen Grigio Fossil Mat — open kitchen and dining floor'),
+  { src: B44 + '132249d4f_FlorimAgedBronzeMatte.webp', alt: 'Florim Aged Bronze Matte — kitchen floor and island' },
+  client('kitchens-terra-tundra-shelves', 'Terra M Tundra Polished — backlit kitchen shelving'),
   { src: B44 + '30fb43551_FlorimIvorieMatte.jpg', alt: 'Florim Ivorie Matte — dining space with stone-effect tiles' },
 ];
 
 export const OUTDOOR = [
   { src: B44 + '87ff89546_FlorimArdoiseBlanc.jpg', alt: 'Florim Ardoise Blanc — Mediterranean terrace dining' },
   { src: B44 + '16b41db4f_FlorimChampagneMatteChampagneGrip.webp', alt: 'Florim Champagne Matte — infinity pool terrace with mountain view' },
+  client('outdoor-indo-steel', 'Indo Steel Mat — stone-walled dining space'),
   { src: B44 + 'fb1443bf3_FlorimMetalBurnishedMatteCementLightGrayMatte.webp', alt: 'Florim Metal Burnished / Cement Light Gray Matte — architectural entrance' },
 ];
 
 export const BEDROOMS = [
+  client('sicoro-poll-mat-bedroom', 'Sicoro Poll Mat — bedroom floor'),
   client('living-ase-corallo-glossy-cemento-matter-webp', 'Florim Corallo Glossy / Cemento Matte — statement bedroom wall'),
   client('living-heritage-emerald-glossy-heritage-cloud-glossy-png', 'Florim Heritage Emerald / Heritage Cloud Glossy — bedroom feature wall'),
 ];

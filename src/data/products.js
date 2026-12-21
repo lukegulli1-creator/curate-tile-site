@@ -47,6 +47,123 @@ export const PRODUCTS = [
     "featured": false
   },
   {
+    "id": "terra-tundra",
+    "title": "Terra M Tundra Polished",
+    "category": "Porcelain Tile",
+    "description": "Marble-inspired porcelain with large cream and taupe stone fragments, dark inclusions and warm amber veining.",
+    "image": "/images/client/terra-tundra-polished.jpg",
+    "hero": "/images/client/terra-tundra-installed-vanity.jpg",
+    "gallery": [
+      "/images/client/terra-tundra-installed-vanity.jpg",
+      "/images/client/kitchens-terra-tundra.jpg",
+      "/images/client/terra-tundra-installed-hallway.jpg",
+      "/images/client/kitchens-terra-tundra-shelves.jpg",
+      "/images/client/terra-tundra-installed-powder-room.jpg"
+    ],
+    "finish": "Polished",
+    "featured": false
+  },
+  {
+    "id": "sicoro-breche",
+    "title": "Sicoro Breche Polished",
+    "category": "Porcelain Tile",
+    "description": "Marble-inspired porcelain with a bright white ground and bold rust and charcoal breccia veining.",
+    "image": "/images/client/sicoro-breche-polished.jpg",
+    "hero": "/images/client/sicoro-breche-installed-lounge.jpg",
+    "gallery": [
+      "/images/client/sicoro-breche-installed-lounge.jpg",
+      "/images/client/sicoro-focal-wall.jpg"
+    ],
+    "finish": "Polished",
+    "featured": false
+  },
+  {
+    "id": "sicoro-poll",
+    "title": "Sicoro Poll Mat",
+    "category": "Porcelain Tile",
+    "description": "Marble-inspired porcelain with dramatic swirls of charcoal, brown, white and soft green.",
+    "image": "/images/client/sicoro-poll-mat.jpg",
+    "hero": "/images/client/sicoro-poll-mat-bedroom.jpg",
+    "gallery": [
+      "/images/client/sicoro-poll-mat-bedroom.jpg",
+      "/images/client/sicoro-focal-wall.jpg"
+    ],
+    "finish": "Matte",
+    "featured": false
+  },
+  {
+    "id": "marquinia-classico",
+    "title": "Marquinia Classico Polished",
+    "category": "Porcelain Tile",
+    "alsoIn": [
+      "Slabs"
+    ],
+    "categoryImage": {
+      "Slabs": "/images/client/marquinia-classico-slab.jpg"
+    },
+    "description": "Marble-inspired porcelain with a deep black ground and crisp white veining.",
+    "image": "/images/client/marquinia-classico-polished.jpg",
+    "gallery": [
+      "/images/client/marquinia-classico-slab.jpg",
+      "/images/client/bathrooms-23.jpg",
+      "/images/client/bathrooms-24.jpg",
+      "/images/client/bathrooms-26.jpg"
+    ],
+    "finish": "Polished",
+    "featured": false
+  },
+  {
+    "id": "indo-steel",
+    "title": "Indo Steel Mat",
+    "category": "Porcelain Tile",
+    "alsoIn": [
+      "Cladding"
+    ],
+    "description": "A matte porcelain in soft steel grey with a subtle troweled texture, for floors, walls and cladding.",
+    "image": "/images/client/indo-steel-mat.jpg",
+    "hero": "/images/client/indo-steel-installed-kitchen-island.jpg",
+    "gallery": [
+      "/images/client/indo-steel-installed-kitchen-island.jpg",
+      "/images/client/indo-steel-installed-bathroom.jpg",
+      "/images/client/indo-steel-installed-living.jpg",
+      "/images/client/kitchen-indo-steel.jpg",
+      "/images/client/focal-wall-indo-steel.jpg",
+      "/images/client/outdoor-indo-steel.jpg",
+      "/images/client/cladding-indo-steel.jpg"
+    ],
+    "finish": "Matte",
+    "featured": false
+  },
+  {
+    "id": "sen-grigio-fossil",
+    "title": "Sen Grigio Fossil Mat",
+    "category": "Porcelain Tile",
+    "description": "A matte stone-look porcelain in mid grey with fine fossil flecks.",
+    "image": "/images/client/sen-grigio-fossil-mat.jpg",
+    "gallery": [
+      "/images/client/kitchen-sen-grigio-fossil.jpg",
+      "/images/client/stairs-sen-grigio-fossil.jpg"
+    ],
+    "finish": "Matte",
+    "featured": false
+  },
+  {
+    "id": "btec-bois",
+    "title": "BTEC Bois Mat",
+    "category": "Porcelain Tile",
+    "description": "A matte wood-look porcelain with natural grain.",
+    "image": "/images/client/img-0478.jpg",
+    "gallery": [
+      "/images/client/img-0477.jpg",
+      "/images/client/img-0474.jpg",
+      "/images/client/img-0481.jpg",
+      "/images/client/img-0480.jpg",
+      "/images/client/img-0479.jpg"
+    ],
+    "finish": "Matte",
+    "featured": false
+  },
+  {
     "id": "etoile-renoir",
     "title": "Étoile Renoir",
     "category": "Slabs",
@@ -153,45 +270,6 @@ export const PRODUCTS = [
     "thickness": "¼\" (6mm)",
     "origin": "Italy",
     "featured": true
-  },
-  {
-    "id": "travertino-classico",
-    "title": "Travertino Classico",
-    "category": "Porcelain Tile",
-    "description": "Cross-cut travertine reproduction with authentic open-vein texture and warm beige tones.",
-    "image": "/images/site/fc8034126_generated_b1737cb9.jpg",
-    "finish": "Soft Touch",
-    "dimensions": "60 x 120 cm",
-    "thickness": "10mm",
-    "origin": "Italy",
-    "collection": "Classico",
-    "featured": false
-  },
-  {
-    "id": "cementine-vintage",
-    "title": "Cementine Vintage",
-    "category": "Porcelain Tile",
-    "description": "Heritage-inspired encaustic pattern tiles with a contemporary color palette.",
-    "image": "/images/site/fc8034126_generated_b1737cb9.jpg",
-    "finish": "Natural",
-    "dimensions": "20 x 20 cm",
-    "thickness": "9mm",
-    "origin": "Italy",
-    "collection": "Decori",
-    "featured": false
-  },
-  {
-    "id": "basaltina-storm",
-    "title": "Basaltina Storm",
-    "category": "Porcelain Tile",
-    "description": "Volcanic basalt reproduction with rugged texture and deep charcoal coloring.",
-    "image": "/images/site/fc8034126_generated_b1737cb9.jpg",
-    "finish": "Structured",
-    "dimensions": "80 x 80 cm",
-    "thickness": "10mm",
-    "origin": "Italy",
-    "collection": "Vulcano",
-    "featured": false
   },
   {
     "id": "sicis-iridium",
