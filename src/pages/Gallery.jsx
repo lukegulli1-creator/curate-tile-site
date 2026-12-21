@@ -9,7 +9,6 @@ const SOURCES = {
   '/gallery/kitchens': G.KITCHENS,
   '/gallery/bathrooms': G.BATHROOMS,
   '/gallery/bedrooms': G.BEDROOMS,
-  '/gallery/living-spaces': G.LIVING,
   '/gallery/statement-walls': G.STATEMENT_WALLS,
   '/gallery/outdoor-spaces': G.OUTDOOR,
   '/gallery/pool-applications': G.POOLS,

@@ -26,7 +26,6 @@ export const GALLERY_LINKS = [
   { label: 'Kitchens', path: '/gallery/kitchens' },
   { label: 'Bathrooms', path: '/gallery/bathrooms' },
   { label: 'Bedrooms', path: '/gallery/bedrooms' },
-  { label: 'Living Spaces', path: '/gallery/living-spaces' },
   { label: 'Statement Walls', path: '/gallery/statement-walls' },
   { label: 'Outdoor Spaces', path: '/gallery/outdoor-spaces' },
   { label: 'Pool Applications', path: '/gallery/pool-applications' },

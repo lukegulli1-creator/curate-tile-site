@@ -17,17 +17,6 @@ export const BATHROOMS = [
   { src: B44 + '0b38bfe0a_FlorimStonewoodMatteSoft.webp', alt: 'Florim Stonewood Matte Soft — minimalist shower' },
   ...range('bathrooms', nums(1, 30), 'Curate Tile bathroom installation'),
   ...['img-0477', 'img-0479', 'img-0480', 'img-0481'].map((n) => client(n, 'Curate Tile bathroom installation')),
-  client('bath-breche-capraia-glossy-webp', 'Florim Breche Capraia Glossy — clawfoot tub on marble'),
-  client('bath-cloudy-white-glossy-smoky-black-matte-ptv-png', 'Florim Cloudy White Glossy / Smoky Black Matte — shower detail'),
-  client('bath-dove-grey-cannet-split-wall-dove-grey-jpg', 'Florim Dove Grey Cannete / Split Wall — lit shower niche'),
-  client('bath-dove-grey-cannet-split-wall-dove-grey-2-jpg', 'Florim Dove Grey Cannete / Split Wall — walk-in shower'),
-  client('bath-etoile-creme-glossy-jpg', 'Florim Etoile Creme Glossy — sunlit marble bathroom'),
-  client('bath-etoile-illusion-glossy-jpg', 'Florim Etoile Illusion Glossy — emerald double vanity'),
-  client('bath-etoile-renoir-glossy-webp', 'Florim Etoile Renoir Glossy — vessel sink and marble'),
-  client('bath-flame-light-matter-flame-light-cannete-webp', 'Florim Flame Light Matte / Cannete — stone shower'),
-  client('bath-heritagye-azure-glossy-webp', 'Florim Heritage Azure Glossy — blue marble vanity wall'),
-  client('bath-opa-yamuna-webp', 'Florim Opal Yamuna — glass-enclosed shower'),
-  client('bath-tesserae-platino-matte-arena-conchiglia-matte-webp', 'Florim Tesserae Platino / Arena Conchiglia Matte — rain shower'),
 ];
 
 export const COMMERCIAL = [
@@ -76,24 +65,4 @@ export const OUTDOOR = [
 export const BEDROOMS = [
   client('living-ase-corallo-glossy-cemento-matter-webp', 'Florim Corallo Glossy / Cemento Matte — statement bedroom wall'),
   client('living-heritage-emerald-glossy-heritage-cloud-glossy-png', 'Florim Heritage Emerald / Heritage Cloud Glossy — bedroom feature wall'),
-];
-
-export const LIVING = [
-  client('living-heritage-flame-glossy-heritage-brown-glossy-png', 'Florim Heritage Flame / Brown Glossy — media wall'),
-  client('living-stone-jura-matte-silk-marble-aubisque-matte-silk-webp', 'Florim Stone Jura / Marble Aubisque Matte Silk — great room'),
-  client('living-mystere-tapis-matter-myst-re-matte-soft-png', 'Florim Mystère Tapis / Matte Soft — loft living space'),
-  client('living-gold-travertine-matte-matte-silk-webp', 'Florim Gold Travertine Matte — modern lounge'),
-  client('living-charem-matte-soft-ombre-matte-soft-png', 'Florim Charem / Ombre Matte Soft — fireplace and stair'),
-  client('living-heritage-flame-glossy-heritage-brown-glossy-webp', 'Florim Heritage Flame / Brown Glossy — fireplace wall'),
-  client('living-soap-stone-matte-soft-serizzo-stone-matte-webp', 'Florim Soap Stone / Serizzo Stone — indoor-outdoor living'),
-  client('living-etoile-creme-glossy-png', 'Florim Etoile Creme Glossy — marble reading nook'),
-  client('living-honey-yamuna-matte-silk-moak-yamuna-matte-silk-webp', 'Florim Honey Yamuna / Moka Yamuna Matte Silk — stone wall'),
-  client('living-outback-flakes-dessert-ground-matte-ptv-webp', 'Florim Outback Flakes / Desert Ground — stair hall'),
-  client('living-talc-matt-jpg', 'Florim Talc Matte — double-height living room'),
-  client('living-stone-jura-matte-silk-marble-aubisque-matte-silk-2-webp', 'Florim Stone Jura / Marble Aubisque — fireplace detail'),
-  client('living-iron-matte-jpg', 'Florim Iron Matte — mid-century lounge'),
-  client('living-earl-grey-mix-glossy-liquorice-matte-ptv-webp', 'Florim Earl Grey Mix / Liquorice Matte — fireplace'),
-  client('living-noir-grip-webp', 'Florim Noir Grip — dark stone living floor'),
-  client('living-aged-white-webp', 'Florim Aged White — airy living room'),
-  client('living-fog-ground-matterptv-webp', 'Florim Fog Ground Matte — floating stair'),
 ];
