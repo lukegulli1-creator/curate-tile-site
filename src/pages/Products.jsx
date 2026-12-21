@@ -1,0 +1,75 @@
+import { useSearchParams } from 'react-router-dom';
+import ProductCard from '../components/products/ProductCard';
+import CategoryCards from '../components/products/CategoryCards';
+import InspirationCarousel from '../components/products/InspirationCarousel';
+import { PRODUCT_CATEGORIES, ACTIVE_CATEGORY_KEYS } from '@/lib/siteNav';
+import { PRODUCTS } from '@/data/products';
+
+export default function Products() {
+  const [searchParams, setSearchParams] = useSearchParams();
+  const activeCategory = searchParams.get('category') || 'All';
+
+  const setActiveCategory = (cat) => {
+    if (cat === 'All') setSearchParams({});
+    else setSearchParams({ category: cat });
+  };
+
+  // Only products in the current category list are shown on the site.
+  const visibleProducts = PRODUCTS.filter((p) => ACTIVE_CATEGORY_KEYS.includes(p.category));
+  const products =
+    activeCategory === 'All'
+      ? visibleProducts
+      : visibleProducts.filter((p) => p.category === activeCategory);
+
+  // Slideshow: products marked "featured"; if none, the first few products.
+  const featured = visibleProducts.filter((p) => p.featured && p.image);
+  const slides = (featured.length ? featured : visibleProducts.filter((p) => p.image)).slice(0, 8);
+
+  const activeLabel =
+    PRODUCT_CATEGORIES.find((c) => c.cat === activeCategory)?.card || activeCategory;
+
+  return (
+    <div className="min-h-screen bg-background">
+      {/* ── Get Inspired slideshow ── */}
+      <InspirationCarousel slides={slides} />
+
+      {/* ── Category Cards ── */}
+      <CategoryCards activeCategory={activeCategory} onSelect={setActiveCategory} />
+
+      {/* ── Active category label ── */}
+      <div className="max-w-[1440px] mx-auto px-6 md:px-12 pt-12 pb-6 flex items-center justify-between border-t border-secondary/50">
+        <h2 className="font-heading text-2xl md:text-3xl font-light tracking-[0.04em]">
+          {activeCategory === 'All' ? 'All Materials' : activeLabel}
+        </h2>
+        {activeCategory !== 'All' && (
+          <button
+            onClick={() => setActiveCategory('All')}
+            className="font-body text-[11px] tracking-[0.15em] uppercase text-muted-foreground hover:text-foreground transition-colors border-b border-muted-foreground/40 pb-0.5"
+          >
+            View All
+          </button>
+        )}
+      </div>
+
+      {/* ── Product Grid ── */}
+      <div className="max-w-[1440px] mx-auto px-6 md:px-12 pb-20 md:pb-32">
+        {products.length === 0 ? (
+          <div className="py-40 text-center">
+            <p className="font-heading text-2xl font-light text-muted-foreground mb-3">
+              New arrivals coming soon
+            </p>
+            <p className="font-body text-sm text-muted-foreground">
+              Our curators are sourcing the finest materials for this collection.
+            </p>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
+            {products.map((product, i) => (
+              <ProductCard key={product.id} product={product} index={i} />
+            ))}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
