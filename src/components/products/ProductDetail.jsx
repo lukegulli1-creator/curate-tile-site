@@ -11,10 +11,11 @@ const specs = (product) => [
   { label: 'Collection', value: product.collection },
 ].filter((s) => s.value);
 
-export default function ProductDetail({ product, onClose }) {
+export default function ProductDetail({ product, onClose, startPhoto }) {
   const specList = specs(product);
   const photos = [...new Set([product.image, ...(product.gallery || [])].filter(Boolean))];
-  const [activePhoto, setActivePhoto] = useState(0);
+  // Opened from the slideshow: start on the photo the viewer clicked.
+  const [activePhoto, setActivePhoto] = useState(Math.max(0, photos.indexOf(startPhoto)));
 
   useEffect(() => {
     const onKey = (e) => e.key === 'Escape' && onClose();

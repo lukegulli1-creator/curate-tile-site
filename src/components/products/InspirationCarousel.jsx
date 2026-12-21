@@ -87,7 +87,7 @@ export default function InspirationCarousel({ slides }) {
       </div>
 
       {openProduct && (
-        <ProductDetail product={openProduct} onClose={() => setOpenProduct(null)} />
+        <ProductDetail product={openProduct} startPhoto={openProduct.hero} onClose={() => setOpenProduct(null)} />
       )}
     </div>
   );
