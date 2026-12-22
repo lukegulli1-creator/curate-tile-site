@@ -3,7 +3,7 @@ import ProductCard from '../components/products/ProductCard';
 import CategoryCards from '../components/products/CategoryCards';
 import InspirationCarousel from '../components/products/InspirationCarousel';
 import { PRODUCT_CATEGORIES, ACTIVE_CATEGORY_KEYS } from '@/lib/siteNav';
-import { PRODUCTS } from '@/data/products';
+import { PRODUCTS, INSPIRATION } from '@/data/products';
 
 export default function Products() {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -23,9 +23,11 @@ export default function Products() {
   // A product can show a different card photo in another category (e.g. its slab photo under Slabs).
   const shown = products.map((p) => (p.categoryImage?.[activeCategory] ? { ...p, image: p.categoryImage[activeCategory] } : p));
 
-  // Slideshow: products marked "featured"; if none, the first few products.
-  const featured = visibleProducts.filter((p) => p.featured && p.image);
-  const slides = (featured.length ? featured : visibleProducts.filter((p) => p.image)).slice(0, 8);
+  // Slideshow: the hand-picked list in data/products.js (each slide opens its product).
+  const slides = INSPIRATION.map((s) => {
+    const p = visibleProducts.find((x) => x.id === s.product);
+    return p && { ...p, slidePhoto: s.photo, slideFocus: s.focus };
+  }).filter(Boolean);
 
   const activeLabel =
     PRODUCT_CATEGORIES.find((c) => c.cat === activeCategory)?.card || activeCategory;

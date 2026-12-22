@@ -359,3 +359,17 @@ export const PRODUCTS = [
     "featured": false
   }
 ];
+
+// "Get Inspired" slideshow on the Products page, in order. Each slide is one
+// product's best installed photo (all 1800px+ so they stay sharp full-screen);
+// clicking it opens that product on this same photo. `focus` = CSS object-position.
+export const INSPIRATION = [
+  { product: "eux-menta", photo: "/images/client/eux-menta-polished-porcelain-tile-image-of-it-installed-for-image-carousel.jpg", focus: "50% 55%" },
+  { product: "etech-fiocco", photo: "/images/client/etech-f-fiocco-polished-installed-photo-for-image-carousel-b.jpg", focus: "50% 60%" },
+  { product: "sicoro-breche", photo: "/images/client/sicoro-breche-installed-lounge.jpg", focus: "50% 55%" },
+  { product: "marquinia-classico", photo: "/images/client/bathrooms-26.jpg", focus: "50% 60%" },
+  { product: "heritage-emerald", photo: "/images/client/living-heritage-emerald-glossy-heritage-cloud-glossy-png.jpg", focus: "50% 50%" },
+  { product: "terra-tundra", photo: "/images/client/terra-tundra-installed-vanity.jpg", focus: "50% 50%" },
+  { product: "sicoro-poll", photo: "/images/client/sicoro-poll-mat-bedroom.jpg", focus: "50% 60%" },
+  { product: "indo-steel", photo: "/images/client/kitchen-indo-steel.jpg", focus: "50% 55%" },
+];
