@@ -5,15 +5,7 @@ import { GALLERY_LINKS } from '@/lib/siteNav';
 import * as G from '@/data/galleries';
 
 // Cover photo + count for each Galleria page
-const SOURCES = {
-  '/gallery/kitchens': G.KITCHENS,
-  '/gallery/bathrooms': G.BATHROOMS,
-  '/gallery/bedrooms': G.BEDROOMS,
-  '/gallery/statement-walls': G.STATEMENT_WALLS,
-  '/gallery/outdoor-spaces': G.OUTDOOR,
-  '/gallery/pool-applications': G.POOLS,
-  '/gallery/commercial-spaces': G.COMMERCIAL,
-};
+const SOURCES = G.GALLERY_SOURCES;
 
 export default function Gallery() {
   const rooms = GALLERY_LINKS.map((l) => ({ ...l, images: SOURCES[l.path] || [] }));

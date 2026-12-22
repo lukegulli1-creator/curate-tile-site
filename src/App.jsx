@@ -14,6 +14,9 @@ import OutdoorSpaces from './pages/gallery/OutdoorSpaces';
 import CommercialSpaces from './pages/gallery/CommercialSpaces';
 import Bedrooms from './pages/gallery/Bedrooms';
 import PoolApplications from './pages/gallery/PoolApplications';
+import Art from './pages/gallery/Art';
+import LivingRoom from './pages/gallery/LivingRoom';
+import Stairs from './pages/gallery/Stairs';
 import Showcase from './pages/insights/Showcase';
 import Events from './pages/insights/Events';
 import InsightsPage from './pages/insights/Insights';
@@ -38,6 +41,9 @@ export default function App() {
           <Route path="/gallery/pool-applications" element={<PoolApplications />} />
           <Route path="/gallery/outdoor-spaces" element={<OutdoorSpaces />} />
           <Route path="/gallery/commercial-spaces" element={<CommercialSpaces />} />
+          <Route path="/gallery/art" element={<Art />} />
+          <Route path="/gallery/living-room" element={<LivingRoom />} />
+          <Route path="/gallery/stairs" element={<Stairs />} />
           <Route path="/insights/showcase" element={<Showcase />} />
           <Route path="/insights/events" element={<Events />} />
           <Route path="/insights/insights" element={<InsightsPage />} />

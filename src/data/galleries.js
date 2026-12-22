@@ -2,6 +2,8 @@
 // /images/client/ photos are Curate Tile's own installations.
 const B44 = '/images/site/';
 const client = (name, alt) => ({ src: `/images/client/${name}.jpg`, alt });
+// Pages Wendy & Lesley picked from their SICIS PDFs (file = <pdf>-p<page>).
+const sicis = (file, alt) => ({ src: `/images/client/sicis/${file}.jpg`, alt });
 const range = (prefix, nums, alt) => nums.map((n) => client(n === 1 ? prefix : `${prefix}-${n}`, alt));
 const nums = (a, b, skip = []) => Array.from({ length: b - a + 1 }, (_, i) => a + i).filter((n) => !skip.includes(n));
 
@@ -51,12 +53,11 @@ export const STATEMENT_WALLS = [
 
 export const KITCHENS = [
   client('kitchens-terra-tundra', 'Terra M Tundra Polished — kitchen counter and backsplash'),
+  sicis('kit-p5', 'SICIS kitchen'),
   client('kitchen-indo-steel', 'Indo Steel Mat — kitchen walls, island and floor'),
-  { src: B44 + 'ba8fe97eb_FlorimForge02MatteCure04Matte.webp', alt: 'Florim Forge 02 Matte / Cure 04 Matte — sleek green kitchen island' },
+  sicis('kit-p12', 'SICIS San Marco / Rialto kitchen'),
   client('kitchen-sen-grigio-fossil', 'Sen Grigio Fossil Mat — open kitchen and dining floor'),
-  { src: B44 + '132249d4f_FlorimAgedBronzeMatte.webp', alt: 'Florim Aged Bronze Matte — kitchen floor and island' },
   client('kitchens-terra-tundra-shelves', 'Terra M Tundra Polished — backlit kitchen shelving'),
-  { src: B44 + '30fb43551_FlorimIvorieMatte.jpg', alt: 'Florim Ivorie Matte — dining space with stone-effect tiles' },
 ];
 
 export const OUTDOOR = [
@@ -71,3 +72,29 @@ export const BEDROOMS = [
   client('living-ase-corallo-glossy-cemento-matter-webp', 'Florim Corallo Glossy / Cemento Matte — statement bedroom wall'),
   client('living-heritage-emerald-glossy-heritage-cloud-glossy-png', 'Florim Heritage Emerald / Heritage Cloud Glossy — bedroom feature wall'),
 ];
+
+export const ART = [
+  sicis('kit-p14', 'SICIS mosaic art — San Marco / Rialto'),
+  sicis('out-p33', 'SICIS art installation — The One Marble'),
+];
+
+export const LIVING_ROOMS = [];
+
+export const STAIRS = [
+  client('stairs-eux-f-fiocco-polished', 'Etech Fiocco Polished — staircase'),
+  client('stairs-sen-grigio-fossil', 'Sen Grigio Fossil Mat — staircase'),
+];
+
+// Galleria page → its photos (used for the menu, the Galleria overview and covers).
+export const GALLERY_SOURCES = {
+  '/gallery/kitchens': KITCHENS,
+  '/gallery/bathrooms': BATHROOMS,
+  '/gallery/bedrooms': BEDROOMS,
+  '/gallery/living-room': LIVING_ROOMS,
+  '/gallery/statement-walls': STATEMENT_WALLS,
+  '/gallery/stairs': STAIRS,
+  '/gallery/outdoor-spaces': OUTDOOR,
+  '/gallery/pool-applications': POOLS,
+  '/gallery/commercial-spaces': COMMERCIAL,
+  '/gallery/art': ART,
+};

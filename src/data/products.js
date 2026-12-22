@@ -272,6 +272,401 @@ export const PRODUCTS = [
     "featured": true
   },
   {
+    "id": "gem-glass-agata-blue",
+    "title": "Agata Blue",
+    "category": "Slabs",
+    "description": "Agata Blue from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-agata-blue.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-agata-lilla",
+    "title": "Agata Lilla",
+    "category": "Slabs",
+    "description": "Agata Lilla from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-agata-lilla.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-aurora",
+    "title": "Aurora",
+    "category": "Slabs",
+    "description": "Aurora from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-aurora.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-bloomer",
+    "title": "Bloomer",
+    "category": "Slabs",
+    "description": "Bloomer from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-bloomer.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-boulder",
+    "title": "Boulder",
+    "category": "Slabs",
+    "description": "Boulder from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-boulder.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-canyon",
+    "title": "Canyon",
+    "category": "Slabs",
+    "description": "Canyon from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-canyon.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-cave",
+    "title": "Cave",
+    "category": "Slabs",
+    "description": "Cave from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-cave.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-chroma",
+    "title": "Chroma",
+    "category": "Slabs",
+    "description": "Chroma from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-chroma.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-cliff",
+    "title": "Cliff",
+    "category": "Slabs",
+    "description": "Cliff from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-cliff.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-clouds",
+    "title": "Clouds",
+    "category": "Slabs",
+    "description": "Clouds from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-clouds.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-corundum",
+    "title": "Corundum",
+    "category": "Slabs",
+    "description": "Corundum from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-corundum.jpg",
+    "gallery": [
+      "/images/site/5f7c420f0_SicisGemGlassCorundum.jpg"
+    ],
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-crater",
+    "title": "Crater",
+    "category": "Slabs",
+    "description": "Crater from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-crater.jpg",
+    "gallery": [
+      "/images/site/c05ec7c2d_SicisGemGlassCrater.jpg"
+    ],
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-crimson",
+    "title": "Crimson",
+    "category": "Slabs",
+    "description": "Crimson from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-crimson.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-crystallised",
+    "title": "Crystallised",
+    "category": "Slabs",
+    "description": "Crystallised from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-crystallised.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-fable",
+    "title": "Fable",
+    "category": "Slabs",
+    "description": "Fable from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-fable.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-frost",
+    "title": "Frost",
+    "category": "Slabs",
+    "description": "Frost from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-frost.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-galaxy",
+    "title": "Galaxy",
+    "category": "Slabs",
+    "description": "Galaxy from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-galaxy.jpg",
+    "gallery": [
+      "/images/site/8c1e294d6_SicisGemGlassGalaxy.jpg"
+    ],
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-grain",
+    "title": "Grain",
+    "category": "Slabs",
+    "description": "Grain from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-grain.jpg",
+    "gallery": [
+      "/images/site/68358b046_SicisGemGlassGrain.jpg"
+    ],
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-ignite",
+    "title": "Ignite",
+    "category": "Slabs",
+    "description": "Ignite from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-ignite.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-lagoon",
+    "title": "Lagoon",
+    "category": "Slabs",
+    "description": "Lagoon from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-lagoon.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-lake",
+    "title": "Lake",
+    "category": "Slabs",
+    "description": "Lake from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-lake.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-landscape",
+    "title": "Landscape",
+    "category": "Slabs",
+    "description": "Landscape from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-landscape.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-lignin",
+    "title": "Lignin",
+    "category": "Slabs",
+    "description": "Lignin from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-lignin.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-magma",
+    "title": "Magma",
+    "category": "Slabs",
+    "description": "Magma from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-magma.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-mahogany",
+    "title": "Mahogany",
+    "category": "Slabs",
+    "description": "Mahogany from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-mahogany.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-neve",
+    "title": "Neve",
+    "category": "Slabs",
+    "description": "Neve from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-neve.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-pangea",
+    "title": "Pangea",
+    "category": "Slabs",
+    "description": "Pangea from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-pangea.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-punctum",
+    "title": "Punctum",
+    "category": "Slabs",
+    "description": "Punctum from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-punctum.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-reef",
+    "title": "Reef",
+    "category": "Slabs",
+    "description": "Reef from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-reef.jpg",
+    "gallery": [
+      "/images/site/45f4caf64_SicisGemGlassReef.jpg"
+    ],
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-river",
+    "title": "River",
+    "category": "Slabs",
+    "description": "River from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-river.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-rock",
+    "title": "Rock",
+    "category": "Slabs",
+    "description": "Rock from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-rock.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-sepia",
+    "title": "Sepia",
+    "category": "Slabs",
+    "description": "Sepia from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-sepia.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-solferino",
+    "title": "Solferino",
+    "category": "Slabs",
+    "description": "Solferino from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-solferino.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-sunburst",
+    "title": "Sunburst",
+    "category": "Slabs",
+    "description": "Sunburst from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-sunburst.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-terrain",
+    "title": "Terrain",
+    "category": "Slabs",
+    "description": "Terrain from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-terrain.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-unakite",
+    "title": "Unakite",
+    "category": "Slabs",
+    "description": "Unakite from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-unakite.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-vulcano",
+    "title": "Vulcano",
+    "category": "Slabs",
+    "description": "Vulcano from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-vulcano.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
+    "id": "gem-glass-waves",
+    "title": "Waves",
+    "category": "Slabs",
+    "description": "Waves from the SICIS Gem Glass collection.",
+    "image": "/images/client/sicis/gem-glass-waves.jpg",
+    "origin": "Italy",
+    "collection": "SICIS Gem Glass",
+    "featured": false
+  },
+  {
     "id": "sicis-iridium",
     "title": "Sicis Iridium",
     "category": "Glass & Marble Mosaic",

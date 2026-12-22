@@ -1,3 +1,4 @@
+import { GALLERY_SOURCES } from '@/data/galleries';
 // Single source of truth for the Products categories and Galleria pages.
 // `cat` is the value stored on products; `menu` is the dropdown label;
 // `card` is the label on the "Browse by Category" cards.
@@ -22,12 +23,18 @@ export const PRODUCTS_LINKS = PRODUCT_CATEGORIES.map((c) => ({
   path: `/products?category=${encodeURIComponent(c.cat)}`,
 }));
 
-export const GALLERY_LINKS = [
+const ALL_GALLERY_LINKS = [
   { label: 'Kitchens', path: '/gallery/kitchens' },
   { label: 'Bathrooms', path: '/gallery/bathrooms' },
   { label: 'Bedrooms', path: '/gallery/bedrooms' },
+  { label: 'Living Room & Furnishings', path: '/gallery/living-room' },
   { label: 'Statement Walls', path: '/gallery/statement-walls' },
+  { label: 'Stairs', path: '/gallery/stairs' },
   { label: 'Outdoor Spaces', path: '/gallery/outdoor-spaces' },
   { label: 'Pool Applications', path: '/gallery/pool-applications' },
   { label: 'Commercial Spaces', path: '/gallery/commercial-spaces' },
+  { label: 'Art', path: '/gallery/art' },
 ];
+
+// A Galleria page appears in the menu once it has at least 3 photos.
+export const GALLERY_LINKS = ALL_GALLERY_LINKS.filter((l) => (GALLERY_SOURCES[l.path] || []).length >= 3);
