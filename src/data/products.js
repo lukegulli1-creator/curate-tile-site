@@ -58,7 +58,8 @@ export const PRODUCTS = [
       "/images/client/kitchens-terra-tundra.jpg",
       "/images/client/terra-tundra-installed-hallway.jpg",
       "/images/client/kitchens-terra-tundra-shelves.jpg",
-      "/images/client/terra-tundra-installed-powder-room.jpg"
+      "/images/client/terra-tundra-installed-powder-room.jpg",
+      "/images/client/new/159-slabs-tundra-b.jpg"
     ],
     "finish": "Polished",
     "featured": false
@@ -107,7 +108,8 @@ export const PRODUCTS = [
       "/images/client/marquinia-classico-slab.jpg",
       "/images/client/bathrooms-23.jpg",
       "/images/client/bathrooms-24.jpg",
-      "/images/client/bathrooms-26.jpg"
+      "/images/client/bathrooms-26.jpg",
+      "/images/client/new/143-slabs-marble-marquinia.jpg"
     ],
     "finish": "Polished",
     "featured": false
@@ -164,6 +166,317 @@ export const PRODUCTS = [
     "featured": false
   },
   {
+    "id": "aux-calcolo-city",
+    "title": "Aux Calcolo City",
+    "category": "Porcelain Tile",
+    "description": "Limestone-inspired porcelain in soft ivory, available as tile and as a full slab.",
+    "image": "/images/client/new/001-aux-calcolo-city-porcelain-tile.jpg",
+    "hero": "/images/client/new/000-aux-calcolo-city-install-image-for-photo-carousel.jpg",
+    "gallery": [
+      "/images/client/new/000-aux-calcolo-city-install-image-for-photo-carousel.jpg",
+      "/images/client/new/104-living-room-focal-walls-aux-calcolo-city.jpg"
+    ],
+    "collection": "Aux",
+    "alsoIn": [
+      "Slabs"
+    ],
+    "categoryImage": {
+      "Slabs": "/images/client/new/002-aux-calcolo-city-slab-photo.jpg"
+    },
+    "featured": false
+  },
+  {
+    "id": "aux-travertine-oro",
+    "title": "Aux Travertine Oro",
+    "category": "Porcelain Tile",
+    "description": "Travertine-inspired porcelain in warm honey tones with soft, flowing veins.",
+    "image": "/images/client/new/005-aux-travertine-oro-porcelain-tile.jpg",
+    "hero": "/images/client/new/003-aux-travertine-oro-install-image.jpg",
+    "gallery": [
+      "/images/client/new/003-aux-travertine-oro-install-image.jpg",
+      "/images/client/new/004-aux-travertine-oro-install-image.jpg",
+      "/images/client/new/103-kitchen-aux-travertine-oro.jpg",
+      "/images/client/new/124-pools-aux-travertine-oro.jpg",
+      "/images/client/new/125-pools-aux-travertine-oro.jpg",
+      "/images/client/new/126-pools-aux-travertine-oro.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "Aux",
+    "featured": false
+  },
+  {
+    "id": "crutec-mud",
+    "title": "Crutec Mud Mat",
+    "category": "Porcelain Tile",
+    "description": "Concrete-inspired porcelain in a deep, earthy taupe.",
+    "image": "/images/client/new/043-crutec-mud-mat-porcelain-tile.jpg",
+    "hero": "/images/client/new/042-crutec-mud-mat-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/new/042-crutec-mud-mat-install-photo-for-image-carousel.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "Crutec",
+    "featured": false
+  },
+  {
+    "id": "dois-blanc",
+    "title": "Dois Blanc Mat",
+    "category": "Porcelain Tile",
+    "description": "Stone-inspired porcelain in soft white with gentle natural veining.",
+    "image": "/images/client/new/045-dois-blanc-mat-porcelain-tile.jpg",
+    "hero": "/images/client/new/044-dois-blanc-mat-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/new/044-dois-blanc-mat-install-photo-for-image-carousel.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "Dois",
+    "featured": false
+  },
+  {
+    "id": "dois-noir",
+    "title": "Dois Noir Mat",
+    "category": "Porcelain Tile",
+    "description": "Slate-inspired porcelain in deep charcoal.",
+    "image": "/images/client/new/049-dois-noir-mat-porcelain-tile.jpg",
+    "hero": "/images/client/new/047-dois-noir-mat-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/new/047-dois-noir-mat-install-photo-for-image-carousel.jpg",
+      "/images/client/new/046-dois-noir-mat-install-photo-for-image-carousel.jpg",
+      "/images/client/new/048-dois-noir-mat-install-photo-for-image-carousel.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "Dois",
+    "featured": false
+  },
+  {
+    "id": "etech-carbon-fiocco",
+    "title": "Etech Carbon Fiocco",
+    "category": "Porcelain Tile",
+    "description": "A terrazzo-look porcelain in charcoal, flecked with fine stone chips.",
+    "image": "/images/client/new/052-etec-carbon-fiocco-porcelain-tile.jpg",
+    "hero": "/images/client/new/051-etec-carbon-fiocco-commercial-install-photo-for-image-carous.jpg",
+    "gallery": [
+      "/images/client/new/051-etec-carbon-fiocco-commercial-install-photo-for-image-carous.jpg",
+      "/images/client/new/050-etec-carbon-fiocco-commercial-install-photo-for-image-carous.jpg"
+    ],
+    "collection": "Etech",
+    "featured": false
+  },
+  {
+    "id": "eux-caramel",
+    "title": "EUX Caramel",
+    "category": "Porcelain Tile",
+    "description": "Onyx-inspired porcelain with rich caramel and amber banding.",
+    "image": "/images/client/new/056-eux-caramel-porcelain-tile.jpg",
+    "hero": "/images/client/new/053-eux-caramel-commercial.jpg",
+    "gallery": [
+      "/images/client/new/053-eux-caramel-commercial.jpg",
+      "/images/client/new/054-eux-caramel-commercial-install-photo-for-image-carousel.jpg",
+      "/images/client/new/055-eux-caramel-install-image-for-photo-carousel.jpg"
+    ],
+    "collection": "EUX",
+    "featured": false
+  },
+  {
+    "id": "eux-cloudy-bianco",
+    "title": "EUX Cloudy Bianco Polished",
+    "category": "Porcelain Tile",
+    "description": "Onyx-inspired porcelain in soft white with cloudy grey movement.",
+    "image": "/images/client/new/059-eux-cloudy-bianco-polished-porcelain-tile.jpg",
+    "hero": "/images/client/new/058-eux-cloudy-bianco-polished-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/new/058-eux-cloudy-bianco-polished-install-photo-for-image-carousel.jpg",
+      "/images/client/new/057-eux-cloudy-bianco-polished-install-photo-for-image-carousel.jpg",
+      "/images/client/new/009-bathrooms-eux-cloudy-bianco-polished.jpg",
+      "/images/client/new/010-bathrooms-eux-cloudy-white-polished.jpg",
+      "/images/client/new/039-commercial-eux-cloudy-white-polished.jpg"
+    ],
+    "finish": "Polished",
+    "collection": "EUX",
+    "featured": false
+  },
+  {
+    "id": "eux-noir-smoke",
+    "title": "EUX Noir Smoke",
+    "category": "Porcelain Tile",
+    "description": "Onyx-inspired porcelain in smoky black with soft grey swirls.",
+    "image": "/images/client/new/062-eux-noir-smoke-porcelain-tile.jpg",
+    "hero": "/images/client/new/060-eux-noir-smoke-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/new/060-eux-noir-smoke-install-photo-for-image-carousel.jpg",
+      "/images/client/new/061-eux-noir-smoke-install-photo-for-image-carousel.jpg"
+    ],
+    "collection": "EUX",
+    "featured": false
+  },
+  {
+    "id": "eux-saggio",
+    "title": "EUX Saggio Polished",
+    "category": "Porcelain Tile",
+    "description": "Onyx-inspired porcelain banded in sage green and cream.",
+    "image": "/images/client/new/063-eux-saggio-mptv-porcelain-tile.jpg",
+    "hero": "/images/client/new/067-eux-saggio-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/new/067-eux-saggio-install-photo-for-image-carousel.jpg",
+      "/images/client/new/065-eux-saggio-install-photo-for-image-carousel.jpg",
+      "/images/client/new/068-eux-saggio-install-photo-for-image-carousel.jpg",
+      "/images/client/new/066-eux-saggio-install-photo-for-image-carousel.jpg"
+    ],
+    "finish": "Polished",
+    "collection": "EUX",
+    "featured": false
+  },
+  {
+    "id": "indo-avorio",
+    "title": "Indo Avorio Mat",
+    "category": "Porcelain Tile",
+    "description": "Cement-inspired porcelain in a light, warm ivory.",
+    "image": "/images/client/new/099-indo-avorio-mat-porcelain-tile.jpg",
+    "hero": "/images/client/new/097-indo-avorio-mat-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/new/097-indo-avorio-mat-install-photo-for-image-carousel.jpg",
+      "/images/client/new/098-indo-avorio-mat-install-photo-for-image-carousel.jpg",
+      "/images/client/new/107-living-room-focal-walls-indo-avorio-mat.jpg",
+      "/images/client/new/108-living-room-focal-walls-indo-avorio-mat.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "Indo",
+    "featured": false
+  },
+  {
+    "id": "nat-forest",
+    "title": "Nat Forest",
+    "category": "Porcelain Tile",
+    "description": "Marble-inspired porcelain with warm brown veining on a sandy ground.",
+    "image": "/images/client/new/116-nat-forest-porcelain-tile.jpg",
+    "hero": "/images/client/new/115-nat-forest-mptv-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/new/115-nat-forest-mptv-install-photo-for-image-carousel.jpg",
+      "/images/client/new/114-nat-forest-mptv-install-photo-for-image-carousel.jpg",
+      "/images/client/new/101-kitchens-nat-forest-mptv.jpg"
+    ],
+    "collection": "Nat",
+    "featured": false
+  },
+  {
+    "id": "onice-bianco-miscela",
+    "title": "Onice Bianco Miscela",
+    "category": "Porcelain Tile",
+    "description": "Onyx-inspired porcelain in white and soft grey.",
+    "image": "/images/client/new/119-onice-bianco-miscela-porcelain-tile.jpg",
+    "hero": "/images/client/new/118-onice-bianco-miscela-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/new/118-onice-bianco-miscela-install-photo-for-image-carousel.jpg",
+      "/images/client/new/117-onice-bianco-miscela-install-photo-for-image-carousel.jpg"
+    ],
+    "collection": "Onice",
+    "featured": false
+  },
+  {
+    "id": "onice-grigio",
+    "title": "Onice Grigio Polished",
+    "category": "Porcelain Tile",
+    "description": "Onyx-inspired porcelain in pale grey with soft, layered movement.",
+    "image": "/images/client/new/120-onice-grigio-polished-porcelain-tile.jpg",
+    "finish": "Polished",
+    "collection": "Onice",
+    "featured": false
+  },
+  {
+    "id": "onice-oro",
+    "title": "Onice Oro Polished",
+    "category": "Porcelain Tile",
+    "description": "Onyx-inspired porcelain in warm gold and amber.",
+    "image": "/images/client/new/121-onice-oro-polished-porcelain-tile.jpg",
+    "hero": "/images/client/new/122-onice-oro-polished-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/new/122-onice-oro-polished-install-photo-for-image-carousel.jpg",
+      "/images/client/new/123-onice-oro-polished-install-photo-for-image-carousel.jpg"
+    ],
+    "finish": "Polished",
+    "collection": "Onice",
+    "featured": false
+  },
+  {
+    "id": "prex-ambra",
+    "title": "Prex Ambra Polished",
+    "category": "Porcelain Tile",
+    "description": "Marble-inspired porcelain in dark grey with crisp white veins.",
+    "image": "/images/client/new/127-prex-ambra-polished-porcelain-tile.jpg",
+    "hero": "/images/client/new/173-prex-ambra-polished-instal-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/new/173-prex-ambra-polished-instal-photo-for-image-carousel.jpg",
+      "/images/client/new/018-bathrooms-prex-ambra-glo.jpg",
+      "/images/client/new/019-bathrooms-prex-ambra-polished.jpg"
+    ],
+    "finish": "Polished",
+    "collection": "Prex",
+    "featured": false
+  },
+  {
+    "id": "sen-brun",
+    "title": "Sen Brun Mat",
+    "category": "Porcelain Tile",
+    "description": "Stone-inspired porcelain in a deep, warm brown.",
+    "image": "/images/client/new/129-sen-brun-mat-porcelain-tile.jpg",
+    "hero": "/images/client/new/128-sen-brun-mat-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/new/128-sen-brun-mat-install-photo-for-image-carousel.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "Sen",
+    "featured": false
+  },
+  {
+    "id": "tiers-nuage",
+    "title": "Tiers Nuage Mat",
+    "category": "Porcelain Tile",
+    "description": "Stone-inspired porcelain in soft cloud grey.",
+    "image": "/images/client/new/165-tiers-nuage-mat-porcelain-tile.jpg",
+    "hero": "/images/client/new/164-tiers-nuage-mat-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/new/164-tiers-nuage-mat-install-photo-for-image-carousel.jpg",
+      "/images/client/new/163-tieres-nuage-mat-install-photo-for-image-carousel.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "Tiers",
+    "featured": false
+  },
+  {
+    "id": "tiers-sable",
+    "title": "Tiers Sable Mat",
+    "category": "Porcelain Tile",
+    "description": "Stone-inspired porcelain in a light sandy beige.",
+    "image": "/images/client/new/169-tiers-sable-mat-porcelain-tile.jpg",
+    "hero": "/images/client/new/166-tiers-sable-mat-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/new/166-tiers-sable-mat-install-photo-for-image-carousel.jpg",
+      "/images/client/new/167-tiers-sable-mat-install-photo-for-image-carousel.jpg",
+      "/images/client/new/168-tiers-sable-mat-install-photo-for-image-carousel.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "Tiers",
+    "featured": false
+  },
+  {
+    "id": "etoile-illusion",
+    "title": "Étoile Illusion Polished",
+    "category": "Porcelain Tile",
+    "description": "Marble-inspired porcelain in vivid teal-green with copper veining.",
+    "image": "/images/client/new/171-toil-illusion-polished-porcelain-tile.jpg",
+    "hero": "/images/client/new/170-toil-illusion-polished-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/new/170-toil-illusion-polished-install-photo-for-image-carousel.jpg",
+      "/images/client/new/026-bathrooms-toil-illusion-polished.jpg",
+      "/images/client/new/027-bathrooms-toil-illusion-polished-2.jpg",
+      "/images/client/new/028-bathrooms-toil-illusion-polished-3.jpg",
+      "/images/client/new/029-bathrooms-toil-illusion-polished-4.jpg"
+    ],
+    "finish": "Polished",
+    "collection": "Étoile",
+    "featured": false
+  },
+  {
     "id": "etoile-renoir",
     "title": "Étoile Renoir",
     "category": "Slabs",
@@ -191,7 +504,8 @@ export const PRODUCTS = [
     "gallery": [
       "/images/site/e4d3b0fc2_FlorimBreachMatte.webp",
       "/images/client/products/breach-face-a.jpg",
-      "/images/client/products/breach-face-b.jpg"
+      "/images/client/products/breach-face-b.jpg",
+      "/images/client/new/100-kitchens-slabs-bianco-noir-breach-polished.jpg"
     ],
     "finish": "Matte · Glossy",
     "dimensions": "63\" x 126\" · 47¼\" x 110¼\" · 47¼\" x 94½\" · 47¼\" x 47¼\" · 23⅝\" x 47¼\"",
@@ -227,7 +541,9 @@ export const PRODUCTS = [
     "gallery": [
       "/images/site/e68217164_FlorimRiceYamunaMatteSilkMokaYamunaMatte.webp",
       "/images/client/products/rice-yamuna-face-a.jpg",
-      "/images/client/products/rice-yamuna-face-b.jpg"
+      "/images/client/products/rice-yamuna-face-b.jpg",
+      "/images/client/new/161-slabs-yamuna.jpg",
+      "/images/client/new/102-kitchens-yamuna.jpg"
     ],
     "finish": "Glossy · Matte Silk",
     "dimensions": "47¼\" x 110¼\" · 47¼\" x 47¼\" · 23⅝\" x 47¼\"",
@@ -270,6 +586,246 @@ export const PRODUCTS = [
     "thickness": "¼\" (6mm)",
     "origin": "Italy",
     "featured": true
+  },
+  {
+    "id": "bianco-lasa",
+    "title": "Bianco Lasa",
+    "category": "Slabs",
+    "description": "Marble-inspired porcelain slab.",
+    "image": "/images/client/new/130-slabs-bianco-lasa.jpg"
+  },
+  {
+    "id": "black-granite",
+    "title": "Black Granite",
+    "category": "Slabs",
+    "description": "Granite-inspired porcelain slab.",
+    "image": "/images/client/new/131-slabs-black-granite.jpg"
+  },
+  {
+    "id": "blue-granite",
+    "title": "Blue Granite",
+    "category": "Slabs",
+    "description": "Granite-inspired porcelain slab.",
+    "image": "/images/client/new/132-slabs-blue-granite.jpg"
+  },
+  {
+    "id": "cement-dark-gray",
+    "title": "Cement Dark Gray",
+    "category": "Slabs",
+    "description": "Cement-inspired porcelain slab.",
+    "image": "/images/client/new/133-slabs-cement-dark-gray.jpg"
+  },
+  {
+    "id": "cement-light-gray",
+    "title": "Cement Light Gray",
+    "category": "Slabs",
+    "description": "Cement-inspired porcelain slab.",
+    "image": "/images/client/new/134-slabs-cement-light-gray.jpg"
+  },
+  {
+    "id": "eternal-gold",
+    "title": "Eternal Gold",
+    "category": "Slabs",
+    "description": "Marble-inspired porcelain slab.",
+    "image": "/images/client/new/135-slabs-eternal-gold-a.jpg",
+    "hero": "/images/client/new/162-stairs-eternal-gold-a-b.jpg",
+    "gallery": [
+      "/images/client/new/162-stairs-eternal-gold-a-b.jpg"
+    ]
+  },
+  {
+    "id": "gold-travertine",
+    "title": "Gold Travertine",
+    "category": "Slabs",
+    "description": "Travertine-inspired porcelain slab.",
+    "image": "/images/client/new/136-slabs-gold-travertine.jpg",
+    "hero": "/images/client/new/105-living-room-focal-walls-aux-travertine-oro-mat.jpg",
+    "gallery": [
+      "/images/client/new/105-living-room-focal-walls-aux-travertine-oro-mat.jpg"
+    ]
+  },
+  {
+    "id": "aubisque",
+    "title": "Aubisque",
+    "category": "Slabs",
+    "description": "Marble-inspired porcelain slab.",
+    "image": "/images/client/new/137-slabs-marble-aubisque.jpg",
+    "hero": "/images/client/new/109-living-room-focal-wall-aux-bisque-silk.jpg",
+    "gallery": [
+      "/images/client/new/109-living-room-focal-wall-aux-bisque-silk.jpg"
+    ]
+  },
+  {
+    "id": "calacatta",
+    "title": "Calacatta",
+    "category": "Slabs",
+    "description": "Marble-inspired porcelain slab.",
+    "image": "/images/client/new/138-slabs-marble-calacatta-a.jpg",
+    "hero": "/images/client/new/111-living-room-calacatta.jpg",
+    "gallery": [
+      "/images/client/new/111-living-room-calacatta.jpg"
+    ]
+  },
+  {
+    "id": "calacatta-gold",
+    "title": "Calacatta Gold",
+    "category": "Slabs",
+    "description": "Marble-inspired porcelain slab.",
+    "image": "/images/client/new/139-slabs-marble-calacatta-gold-a.jpg"
+  },
+  {
+    "id": "breche-capraia",
+    "title": "Brèche Capraia",
+    "category": "Slabs",
+    "description": "Marble-inspired porcelain slab.",
+    "image": "/images/client/new/140-slabs-marble-capraia.jpg",
+    "hero": "/images/client/new/007-bathrooms-chevre-breche-polished.jpg",
+    "gallery": [
+      "/images/client/new/007-bathrooms-chevre-breche-polished.jpg"
+    ]
+  },
+  {
+    "id": "gray",
+    "title": "Gray",
+    "category": "Slabs",
+    "description": "Marble-inspired porcelain slab.",
+    "image": "/images/client/new/141-slabs-marble-gray.jpg",
+    "hero": "/images/client/new/100-kitchens-slabs-bianco-noir-breach-polished.jpg",
+    "gallery": [
+      "/images/client/new/100-kitchens-slabs-bianco-noir-breach-polished.jpg"
+    ]
+  },
+  {
+    "id": "laurent",
+    "title": "Laurent",
+    "category": "Slabs",
+    "description": "Marble-inspired porcelain slab.",
+    "image": "/images/client/new/142-slabs-marble-laurent.jpg"
+  },
+  {
+    "id": "statuario",
+    "title": "Statuario",
+    "category": "Slabs",
+    "description": "Marble-inspired porcelain slab.",
+    "image": "/images/client/new/144-slabs-marble-statuario-a.jpg"
+  },
+  {
+    "id": "marfil",
+    "title": "Marfil",
+    "category": "Slabs",
+    "description": "Stone-inspired porcelain slab.",
+    "image": "/images/client/new/145-slabs-marfil.jpg"
+  },
+  {
+    "id": "metal-burnished",
+    "title": "Metal Burnished",
+    "category": "Slabs",
+    "description": "Metal-inspired porcelain slab.",
+    "image": "/images/client/new/146-slabs-metal-burnished.jpg"
+  },
+  {
+    "id": "mountain-peak",
+    "title": "Mountain Peak",
+    "category": "Slabs",
+    "description": "Marble-inspired porcelain slab.",
+    "image": "/images/client/new/147-slabs-mountain-peak.jpg"
+  },
+  {
+    "id": "pearl-travertine",
+    "title": "Pearl Travertine",
+    "category": "Slabs",
+    "description": "Travertine-inspired porcelain slab.",
+    "image": "/images/client/new/148-slabs-pearl-travetine.jpg",
+    "hero": "/images/client/new/071-focal-walls-perle-trav.jpg",
+    "gallery": [
+      "/images/client/new/071-focal-walls-perle-trav.jpg",
+      "/images/client/new/017-bathrooms-perla-trav-mat.jpg"
+    ]
+  },
+  {
+    "id": "plimawhite",
+    "title": "PlimaWhite",
+    "category": "Slabs",
+    "description": "Stone-inspired porcelain slab.",
+    "image": "/images/client/new/149-slabs-plimawhite-01.jpg"
+  },
+  {
+    "id": "shake-travertine",
+    "title": "Shake Travertine",
+    "category": "Slabs",
+    "description": "Travertine-inspired porcelain slab.",
+    "image": "/images/client/new/150-slabs-shake-travertine.jpg"
+  },
+  {
+    "id": "stone-01",
+    "title": "Stone 01",
+    "category": "Slabs",
+    "description": "Stone-inspired porcelain slab.",
+    "image": "/images/client/new/151-slabs-stone-01.jpg"
+  },
+  {
+    "id": "stone-brown",
+    "title": "Stone Brown",
+    "category": "Slabs",
+    "description": "Stone-inspired porcelain slab.",
+    "image": "/images/client/new/152-slabs-stone-brown.jpg"
+  },
+  {
+    "id": "stone-chablis",
+    "title": "Stone Chablis",
+    "category": "Slabs",
+    "description": "Stone-inspired porcelain slab.",
+    "image": "/images/client/new/153-slabs-stone-chablis.jpg"
+  },
+  {
+    "id": "stone-dordogne",
+    "title": "Stone Dordogne",
+    "category": "Slabs",
+    "description": "Stone-inspired porcelain slab.",
+    "image": "/images/client/new/154-slabs-stone-dordogne.jpg"
+  },
+  {
+    "id": "stone-gris",
+    "title": "Stone Gris",
+    "category": "Slabs",
+    "description": "Stone-inspired porcelain slab.",
+    "image": "/images/client/new/155-slabs-stone-gris.jpg"
+  },
+  {
+    "id": "stone-jura",
+    "title": "Stone Jura",
+    "category": "Slabs",
+    "description": "Stone-inspired porcelain slab.",
+    "image": "/images/client/new/156-slabs-stone-jura.jpg",
+    "hero": "/images/client/new/109-living-room-focal-wall-aux-bisque-silk.jpg",
+    "gallery": [
+      "/images/client/new/109-living-room-focal-wall-aux-bisque-silk.jpg"
+    ]
+  },
+  {
+    "id": "stone-montpellier",
+    "title": "Stone Montpellier",
+    "category": "Slabs",
+    "description": "Stone-inspired porcelain slab.",
+    "image": "/images/client/new/157-slabs-stone-montpellier.jpg",
+    "hero": "/images/client/new/104-living-room-focal-walls-aux-calcolo-city.jpg",
+    "gallery": [
+      "/images/client/new/104-living-room-focal-walls-aux-calcolo-city.jpg"
+    ]
+  },
+  {
+    "id": "stone-noir",
+    "title": "Stone Noir",
+    "category": "Slabs",
+    "description": "Stone-inspired porcelain slab.",
+    "image": "/images/client/new/158-slabs-stone-noir.jpg"
+  },
+  {
+    "id": "verde-alpi",
+    "title": "Verde Alpi",
+    "category": "Slabs",
+    "description": "Marble-inspired porcelain slab.",
+    "image": "/images/client/new/160-slabs-verde-alpi.jpg"
   },
   {
     "id": "gem-glass-agata-blue",
@@ -767,4 +1323,23 @@ export const INSPIRATION = [
   { product: "terra-tundra", photo: "/images/client/terra-tundra-installed-vanity.jpg", focus: "50% 50%" },
   { product: "sicoro-poll", photo: "/images/client/sicoro-poll-mat-bedroom.jpg", focus: "50% 60%" },
   { product: "indo-steel", photo: "/images/client/kitchen-indo-steel.jpg", focus: "50% 55%" },
+  { product: "etoile-illusion", photo: "/images/client/new/170-toil-illusion-polished-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "eux-caramel", photo: "/images/client/new/053-eux-caramel-commercial.jpg", focus: "50% 50%" },
+  { product: "aux-travertine-oro", photo: "/images/client/new/003-aux-travertine-oro-install-image.jpg", focus: "50% 50%" },
+  { product: "onice-bianco-miscela", photo: "/images/client/new/118-onice-bianco-miscela-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "eux-saggio", photo: "/images/client/new/067-eux-saggio-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "nat-forest", photo: "/images/client/new/115-nat-forest-mptv-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "eux-noir-smoke", photo: "/images/client/new/060-eux-noir-smoke-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "crutec-mud", photo: "/images/client/new/042-crutec-mud-mat-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "eux-cloudy-bianco", photo: "/images/client/new/058-eux-cloudy-bianco-polished-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "prex-ambra", photo: "/images/client/new/173-prex-ambra-polished-instal-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "etech-carbon-fiocco", photo: "/images/client/new/051-etec-carbon-fiocco-commercial-install-photo-for-image-carous.jpg", focus: "50% 50%" },
+  { product: "indo-avorio", photo: "/images/client/new/097-indo-avorio-mat-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "aux-calcolo-city", photo: "/images/client/new/000-aux-calcolo-city-install-image-for-photo-carousel.jpg", focus: "50% 50%" },
+  { product: "sen-brun", photo: "/images/client/new/128-sen-brun-mat-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "tiers-nuage", photo: "/images/client/new/164-tiers-nuage-mat-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "tiers-sable", photo: "/images/client/new/166-tiers-sable-mat-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "onice-oro", photo: "/images/client/new/122-onice-oro-polished-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "dois-noir", photo: "/images/client/new/047-dois-noir-mat-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "dois-blanc", photo: "/images/client/new/044-dois-blanc-mat-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
 ];

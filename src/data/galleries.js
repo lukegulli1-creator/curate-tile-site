@@ -4,60 +4,64 @@ const B44 = '/images/site/';
 const client = (name, alt) => ({ src: `/images/client/${name}.jpg`, alt });
 // Pages Wendy & Lesley picked from their SICIS PDFs (file = <pdf>-p<page>).
 const sicis = (file, alt) => ({ src: `/images/client/sicis/${file}.jpg`, alt });
+// New labeled photos from the shared Drive folder (Dec 2026).
+const nw = (file, alt) => ({ src: `/images/client/new/${file}.jpg`, alt });
 const range = (prefix, nums, alt) => nums.map((n) => client(n === 1 ? prefix : `${prefix}-${n}`, alt));
 const nums = (a, b, skip = []) => Array.from({ length: b - a + 1 }, (_, i) => a + i).filter((n) => !skip.includes(n));
 
 export const BATHROOMS = [
-  client('bathrooms-gem-glass-0872', 'Glass bathtub against a book-matched onyx wall'),
-  { src: B44 + 'd20931a7c_FlorimEtoileRenoirGlossy.jpg', alt: 'Florim Etoile Renoir Glossy — freestanding bath' },
-  client('bathrooms-gem-glass-green', 'Backlit green Gem Glass bath, shower and vanity'),
-  client('bathrooms-gem-glass-0871', 'Blue glass bathtub with stone-look wall and vanity'),
-  client('bathrooms-23', 'Marquinia Classico Polished — black floor and vanity'),
-  client('bathrooms-gem-glass-0868', 'Backlit blue Gem Glass round bathtub'),
-  client('bathrooms', 'Curate Tile bathroom — onyx double vanity'),
-  client('bathrooms-24', 'Marquinia Classico Polished — black marble-look vanity'),
+  nw('025-bathrooms-toil-illusion-polished', "Étoile Illusion Polished — teal double vanity"),
+  nw('083-gem-glass-mosaic-bathroom', "SICIS Gem Glass — gold mosaic powder room"),
+  nw('014-bathrooms-patrimoine-azure', "Heritage Azure — freestanding bath"),
+  nw('030-bathrooms-toil-reno-polished', "Étoile Renoir Polished — black bath and marble wall"),
+  client('bathrooms-gem-glass-green', "Backlit green Gem Glass bath, shower and vanity"),
+  nw('009-bathrooms-eux-cloudy-bianco-polished', "EUX Cloudy Bianco Polished — bath and shower"),
+  client('bathrooms-gem-glass-0872', "Glass bathtub against a book-matched onyx wall"),
+  nw('024-bathrooms-toil-crema-polished', "Étoile Crème Polished — double vanity"),
 ];
 
 export const COMMERCIAL = [
-  { src: B44 + '45f4caf64_SicisGemGlassReef.jpg', alt: 'Sicis Gem Glass Reef — mosaic ceiling luxury boutique' },
-  client('commercial-11', 'Curate Tile commercial — marble reception desk'),
-  { src: B44 + '1edfd6348_FlorimAlmondGlossyCaramelGlossy.jpg', alt: 'Florim Almond Glossy / Caramel Glossy — luxury restaurant dining' },
-  { src: B44 + 'ef104408b_SicisGemGlassOnigem.jpg', alt: 'Sicis Gem Glass Onigem — backlit onyx bar' },
-  client('commercial-15', 'Curate Tile commercial — round reception'),
-  client('commercial-7', 'Curate Tile commercial — hotel lobby'),
-  client('commercial-12', 'Curate Tile commercial — bar with marble floor'),
-  client('commercial-24', 'Curate Tile commercial — hotel lobby with chandelier'),
+  nw('053-eux-caramel-commercial', "EUX Caramel — hotel lobby"),
+  nw('039-commercial-eux-cloudy-white-polished', "EUX Cloudy Bianco — lobby"),
+  client('commercial-11', "Curate Tile commercial — marble reception desk"),
+  nw('036-commercial-eux-almond-mptv', "Almond — restaurant dining"),
+  nw('051-etec-carbon-fiocco-commercial-install-photo-for-image-carous', "Etech Carbon Fiocco — lounge"),
+  nw('041-commerical-patta-guyana', "Ghiaia and Pisé Melange — reception"),
+  client('commercial-7', "Curate Tile commercial — hotel lobby"),
+  nw('080-gem-glass-mosaics-commercial-photo', "SICIS Gem Glass — blue mosaic spa"),
 ];
 
 export const POOLS = [
-  client('pools-8', 'Curate Tile pool installation'),
-  client('pools', 'Curate Tile pool installation'),
-  client('pools-section', 'Curate Tile pool installation'),
-  client('pools-6', 'Curate Tile pool installation'),
-  client('pools-11', 'Curate Tile pool installation'),
-  client('pools-10', 'Curate Tile pool installation'),
-  client('pools-9', 'Curate Tile pool installation'),
-  client('pools-7', 'Curate Tile pool installation'),
+  nw('088-gem-glass-mosaic-pool', "SICIS Gem Glass — skylit spa pool"),
+  nw('124-pools-aux-travertine-oro', "Aux Travertine Oro — courtyard pool"),
+  nw('089-gem-glass-mosaic-pools', "SICIS Gem Glass — daisy mosaic pool"),
+  client('pools-8', "Curate Tile pool installation"),
+  nw('095-gem-glass-slab-pool', "SICIS Gem Glass — outdoor pool"),
+  client('pools', "Curate Tile pool installation"),
+  client('pools-section', "Curate Tile pool installation"),
+  client('pools-6', "Curate Tile pool installation"),
 ];
 
 export const STATEMENT_WALLS = [
-  { src: B44 + '68358b046_SicisGemGlassGrain.jpg', alt: 'Sicis Gem Glass Grain — dramatic marble bathroom wall' },
-  client('sicoro-focal-wall', 'Sicoro Breche Polished and Sicoro Poll Mat — dining room feature wall'),
-  { src: B44 + '63dc4fa02_FlorimHeritageEmeraldGlossyHeritageCloudMatteSilk.webp', alt: 'Florim Heritage Emerald Glossy — green stone feature wall' },
-  { src: B44 + '8c1e294d6_SicisGemGlassGalaxy.jpg', alt: 'Sicis Gem Glass Galaxy — blue glass panel outdoor' },
-  client('focal-wall-indo-steel', 'Indo Steel Mat — curved-line feature wall'),
-  { src: B44 + 'c9571b7bc_FlorimEtoileSymphonieMatte.jpg', alt: 'Florim Etoile Symphonie Matte — marble focal wall with sofa' },
-  { src: B44 + 'c9fac8de2_SicisiPixCollectionMosaic.jpg', alt: 'Sicis iPix Collection Mosaic — library mural wall' },
-  client('focal-walls', 'Curate Tile statement wall'),
+  nw('086-gem-glass-mosaic-focal-wall', "SICIS Gem Glass — blue mosaic foyer wall"),
+  nw('069-focal-walls-living-rooms-patrimoine-brown-flame', "Heritage Brown & Flame — living room feature wall"),
+  nw('106-living-room-focal-walls-heritage-emerald', "Heritage Emerald — green stone feature wall"),
+  nw('073-focal-wall-patrimoine-aqua', "Heritage Aqua — green-veined focal wall"),
+  nw('071-focal-walls-perle-trav', "Pearl Travertine — focal wall"),
+  client('sicoro-focal-wall', "Sicoro Breche Polished and Sicoro Poll Mat — dining room feature wall"),
+  client('focal-wall-indo-steel', "Indo Steel Mat — curved-line feature wall"),
+  nw('072-focal-walls-toil-symphonie', "Étoile Symphonie — marble focal wall"),
 ];
 
 export const KITCHENS = [
-  client('kitchens-terra-tundra', 'Terra M Tundra Polished — kitchen counter and backsplash'),
-  sicis('kit-p5', 'SICIS kitchen'),
-  client('kitchen-indo-steel', 'Indo Steel Mat — kitchen walls, island and floor'),
-  sicis('kit-p12', 'SICIS San Marco / Rialto kitchen'),
-  client('kitchen-sen-grigio-fossil', 'Sen Grigio Fossil Mat — open kitchen and dining floor'),
-  client('kitchens-terra-tundra-shelves', 'Terra M Tundra Polished — backlit kitchen shelving'),
+  client('kitchens-terra-tundra', "Terra M Tundra Polished — kitchen counter and backsplash"),
+  nw('100-kitchens-slabs-bianco-noir-breach-polished', "Gray and Breach — kitchen island"),
+  sicis('kit-p5', "SICIS kitchen"),
+  nw('101-kitchens-nat-forest-mptv', "Nat Forest — kitchen backsplash"),
+  client('kitchen-indo-steel', "Indo Steel Mat — kitchen walls, island and floor"),
+  sicis('kit-p12', "SICIS San Marco / Rialto kitchen"),
+  nw('103-kitchen-aux-travertine-oro', "Aux Travertine Oro — dining niche"),
+  nw('102-kitchens-yamuna', "Yamuna — kitchen counter and backsplash"),
 ];
 
 export const OUTDOOR = [
@@ -68,21 +72,37 @@ export const OUTDOOR = [
 ];
 
 export const BEDROOMS = [
-  client('sicoro-poll-mat-bedroom', 'Sicoro Poll Mat — bedroom floor'),
-  client('living-ase-corallo-glossy-cemento-matter-webp', 'Florim Corallo Glossy / Cemento Matte — statement bedroom wall'),
-  client('living-heritage-emerald-glossy-heritage-cloud-glossy-png', 'Florim Heritage Emerald / Heritage Cloud Glossy — bedroom feature wall'),
+  nw('033-bedrooms-focal-walls-patta-bia-mat', "Pisé Sabbia Mat — bedroom feature wall"),
+  client('sicoro-poll-mat-bedroom', "Sicoro Poll Mat — bedroom floor"),
+  client('living-heritage-emerald-glossy-heritage-cloud-glossy-png', "Heritage Emerald / Heritage Cloud — bedroom feature wall"),
+  nw('035-bedrooms-toil-trop-pol', "Étoile Tropical Polished — bath and bedroom suite"),
+  client('living-ase-corallo-glossy-cemento-matter-webp', "Florim Corallo Glossy / Cemento Matte — statement bedroom wall"),
+  nw('006-bathrooms-focal-walls-onice-blanche', "Onyx Blanche — bedroom feature wall"),
+  nw('172-bedrooms-focal-walls', "Pisé Limo, Argilla and Sabbia — bedroom"),
 ];
 
 export const ART = [
-  sicis('kit-p14', 'SICIS mosaic art — San Marco / Rialto'),
-  sicis('out-p33', 'SICIS art installation — The One Marble'),
+  sicis('kit-p14', "SICIS mosaic art — San Marco / Rialto"),
+  sicis('out-p33', "SICIS art installation — The One Marble"),
+  nw('082-gem-glass-mosaic-art-category-bathroom', "SICIS Gem Glass — lotus mosaic"),
+  nw('092-gem-glass-slab-art-category', "SICIS Gem Glass — jungle slab door panels"),
 ];
 
-export const LIVING_ROOMS = [];
+export const LIVING_ROOMS = [
+  nw('110-living-rooms-great-room-toil-crema-polished', "Étoile Crème Polished — great room"),
+  nw('112-living-room-eux-saggio-polished', "EUX Saggio Polished — living room"),
+  nw('106-living-room-focal-walls-heritage-emerald', "Heritage Emerald — living room"),
+  nw('113-living-room-solidate-bleu', "Sodalite Bleu — living room"),
+  nw('111-living-room-calacatta', "Calacatta Altissimo Blanc — living room"),
+  nw('104-living-room-focal-walls-aux-calcolo-city', "Aux Calcolo City and Stone Montpellier — living room"),
+  nw('109-living-room-focal-wall-aux-bisque-silk', "Aubisque and Stone Jura — living room"),
+  nw('105-living-room-focal-walls-aux-travertine-oro-mat', "Gold Travertine — living room"),
+];
 
 export const STAIRS = [
-  client('stairs-eux-f-fiocco-polished', 'Etech Fiocco Polished — staircase'),
-  client('stairs-sen-grigio-fossil', 'Sen Grigio Fossil Mat — staircase'),
+  nw('162-stairs-eternal-gold-a-b', "Eternal Gold — staircase"),
+  client('stairs-eux-f-fiocco-polished', "Etech Fiocco Polished — staircase"),
+  client('stairs-sen-grigio-fossil', "Sen Grigio Fossil Mat — staircase"),
 ];
 
 // Galleria page → its photos (used for the menu, the Galleria overview and covers).
