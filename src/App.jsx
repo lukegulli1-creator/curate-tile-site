@@ -3,6 +3,7 @@ import PageNotFound from './lib/PageNotFound';
 import ScrollToTop from './components/ScrollToTop';
 import Layout from './components/Layout';
 import Home from './pages/Home';
+import HomeDraft from './pages/HomeDraft';
 import Products from './pages/Products';
 import Gallery from './pages/Gallery';
 import About from './pages/About';
@@ -29,6 +30,7 @@ export default function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
+          <Route path="/home-draft" element={<HomeDraft />} />
           <Route path="/products" element={<Products />} />
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/about" element={<About />} />
