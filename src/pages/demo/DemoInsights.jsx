@@ -52,6 +52,16 @@ function EventCard({ e, className = '', aspect, big = false, delay = 0 }) {
 }
 
 export function DemoShowcase() {
+  if (EVENTS.length === 0) {
+    return (
+      <ComingSoon
+        eyebrow="Insights & Events"
+        lines={['Moments that', <>define the <em className="italic">collection.</em></>]}
+        words={['Showroom moments', 'Installations', 'Design collaborations', 'Behind the scenes']}
+        note="Showroom moments and installations will be featured here."
+      />
+    );
+  }
   const [first, ...rest] = EVENTS;
   return (
     <div className="bg-background">

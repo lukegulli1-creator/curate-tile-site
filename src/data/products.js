@@ -1,5 +1,4 @@
-// Product catalog. Real Curate Tile products first; the rest are placeholder
-// products from the original site — replace or remove as real products are added.
+// Product catalog (Curate Tile's real products).
 // image = tile swatch · hero = installed photo used in the Get Inspired slideshow
 // gallery = extra photos shown as thumbnails in the product popup.
 export const PRODUCTS = [
@@ -1222,93 +1221,6 @@ export const PRODUCTS = [
     "collection": "SICIS Gem Glass",
     "featured": false
   },
-  {
-    "id": "sicis-iridium",
-    "title": "Sicis Iridium",
-    "category": "Glass & Marble Mosaic",
-    "description": "Handcrafted micro-mosaic in iridescent gold and bronze tesserae. Each piece is a miniature work of art.",
-    "image": "/images/site/4ba6b2ccf_generated_d4020b39.jpg",
-    "finish": "Iridescent",
-    "dimensions": "Custom",
-    "thickness": "4mm",
-    "origin": "Italy — Ravenna",
-    "collection": "Sicis Orientale",
-    "featured": false
-  },
-  {
-    "id": "sicis-waterglass",
-    "title": "Sicis Waterglass",
-    "category": "Glass & Marble Mosaic",
-    "description": "Fluid, water-inspired mosaic in graduated ocean blues and silvers.",
-    "image": "/images/site/4ba6b2ccf_generated_d4020b39.jpg",
-    "finish": "Glossy",
-    "dimensions": "Custom",
-    "thickness": "4mm",
-    "origin": "Italy — Ravenna",
-    "collection": "Sicis Aqua",
-    "featured": false
-  },
-  {
-    "id": "sicis-neoglass",
-    "title": "Sicis Neoglass",
-    "category": "Glass & Marble Mosaic",
-    "description": "Contemporary glass mosaic with a modern color palette and clean geometric forms.",
-    "image": "/images/site/4ba6b2ccf_generated_d4020b39.jpg",
-    "finish": "Matte",
-    "dimensions": "30 x 30 cm sheets",
-    "thickness": "4mm",
-    "origin": "Italy — Ravenna",
-    "collection": "Sicis Neo",
-    "featured": false
-  },
-  {
-    "id": "ravenna-medallion",
-    "title": "Ravenna Floor Medallion",
-    "category": "Custom Borders & Medallions",
-    "description": "Classical Romanesque floor medallion in marble and semi-precious stone inlay.",
-    "image": "/images/site/4ba6b2ccf_generated_d4020b39.jpg",
-    "finish": "Polished",
-    "dimensions": "Ø 200 cm",
-    "origin": "Italy",
-    "collection": "Heritage Medallions",
-    "featured": false
-  },
-  {
-    "id": "fresco-murale",
-    "title": "Fresco Murale",
-    "category": "Custom Borders & Medallions",
-    "description": "Large-format artistic mural on porcelain panels — a contemporary interpretation of Italian fresco tradition.",
-    "image": "/images/site/4ba6b2ccf_generated_d4020b39.jpg",
-    "finish": "Matte",
-    "dimensions": "300 x 150 cm",
-    "origin": "Italy",
-    "collection": "Arte Murale",
-    "featured": false
-  },
-  {
-    "id": "murano-pendant",
-    "title": "Murano Pendant",
-    "category": "Custom Furnishing & Lighting",
-    "description": "Hand-blown Murano glass pendant light with organic sculptural form. Each piece is unique.",
-    "image": "/images/site/948235a1f_generated_91068c8d.jpg",
-    "finish": "Hand-blown glass",
-    "dimensions": "Ø 45 cm",
-    "origin": "Italy — Murano",
-    "collection": "Luce Artisan",
-    "featured": false
-  },
-  {
-    "id": "pietra-console",
-    "title": "Pietra Console",
-    "category": "Custom Furnishing & Lighting",
-    "description": "Sculptural console table carved from a single block of Calacatta marble with bronze base.",
-    "image": "/images/site/948235a1f_generated_91068c8d.jpg",
-    "finish": "Polished marble / Brushed bronze",
-    "dimensions": "180 x 45 x 85 cm",
-    "origin": "Italy",
-    "collection": "Pietra Furniture",
-    "featured": false
-  }
 ];
 
 // "Get Inspired" slideshow on the Products page, in order. Each slide is one

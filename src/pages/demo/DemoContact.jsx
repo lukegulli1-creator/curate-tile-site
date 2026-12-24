@@ -45,6 +45,7 @@ export default function DemoContact() {
     message: product ? `I'd like to learn more about ${product}.` : '',
   });
   const [status, setStatus] = useState('idle');
+  const [mailto, setMailto] = useState('');
   const set = (k) => (v) => setForm((f) => ({ ...f, [k]: v }));
 
   const submit = async (e) => {
@@ -54,8 +55,10 @@ export default function DemoContact() {
         `Name: ${form.name}`, `Email: ${form.email}`, form.phone && `Phone: ${form.phone}`,
         form.company && `Company: ${form.company}`, `Interest: ${form.interest}`, '', form.message,
       ].filter((l) => l !== false && l !== '').join('\n');
-      window.location.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent('Website inquiry — ' + form.interest)}&body=${encodeURIComponent(body)}`;
-      setStatus('sent');
+      const href = `mailto:${CONTACT.email}?subject=${encodeURIComponent('Website inquiry — ' + form.interest)}&body=${encodeURIComponent(body)}`;
+      setMailto(href);
+      window.location.href = href;
+      setStatus('mailto');
       return;
     }
     setStatus('sending');
@@ -107,7 +110,20 @@ export default function DemoContact() {
 
       {/* Form side */}
       <div className="md:col-span-7 px-6 md:px-16 lg:px-24 pt-16 md:pt-44 pb-24">
-        {status === 'sent' ? (
+        {status === 'mailto' ? (
+          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="py-24">
+            <Eyebrow>One last step</Eyebrow>
+            <h2 className="font-heading font-light text-5xl md:text-6xl mt-6">Press send in <em className="italic">your email.</em></h2>
+            <p className="font-body text-sm text-muted-foreground max-w-md mt-6 leading-relaxed">
+              Your email app should have opened with your message ready. Didn't open? Email us at{' '}
+              <a href={`mailto:${CONTACT.email}`} className="text-foreground underline underline-offset-4">{CONTACT.email}</a> or call {CONTACT.phone}.
+            </p>
+            <div className="flex items-center gap-6 mt-10">
+              <a href={mailto} className="font-body text-[12px] tracking-[0.18em] uppercase bg-foreground text-background px-8 py-4 rounded-full hover:bg-[#2a2622] transition-colors">Open email again</a>
+              <button onClick={() => setStatus('idle')} className="font-body text-[12px] tracking-[0.18em] uppercase text-muted-foreground hover:text-foreground">Back to form</button>
+            </div>
+          </motion.div>
+        ) : status === 'sent' ? (
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="py-24">
             <div className="w-14 h-14 rounded-full border border-foreground flex items-center justify-center mb-8"><Check size={22} /></div>
             <h2 className="font-heading font-light text-6xl">Thank you.</h2>

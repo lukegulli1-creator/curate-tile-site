@@ -68,27 +68,37 @@ const MATERIALS = [
     name: 'Glass & Marble Mosaic',
     line: 'SICIS mosaic, set by hand into walls, floors and works of art.',
     img: '/images/client/sicis/focal-p186.jpg',
-    link: '/products?category=Glass+%26+Marble+Mosaic',
+    cat: 'Glass & Marble Mosaic',
+    fallback: '/gallery/art',
   },
   {
     name: 'Gem Glass',
     line: 'Backlit glass that turns a wall into a source of light and color.',
     img: '/images/client/new/086-gem-glass-mosaic-focal-wall.jpg',
-    link: '/gallery/art',
+    link: '/products?category=Slabs',
   },
   {
     name: 'Custom Borders & Medallions',
     line: 'Inlaid floors and patterns, cut to the room.',
     img: '/images/client/sicis/floor-p43.jpg',
-    link: '/products?category=Custom+Borders+%26+Medallions',
+    cat: 'Custom Borders & Medallions',
+    fallback: '/gallery/art',
   },
   {
     name: 'Custom Furnishing & Lighting',
     line: 'Furniture and light made from the same materials as the walls.',
     img: '/images/client/sicis/focal-p278.jpg',
-    link: '/products?category=Custom+Furnishing+%26+Lighting',
+    cat: 'Custom Furnishing & Lighting',
+    fallback: '/gallery/living-room',
   },
 ];
+
+// A category panel links to its products once there are any; until then to the photos that show it.
+const linkFor = (m) =>
+  m.link ||
+  (PRODUCTS.some((p) => p.category === m.cat || (p.alsoIn || []).includes(m.cat))
+    ? `/products?category=${encodeURIComponent(m.cat)}`
+    : m.fallback);
 
 function Collection() {
   const section = useRef(null);
@@ -122,7 +132,7 @@ function Collection() {
           </div>
 
           {MATERIALS.map((m, i) => (
-            <Link key={m.name} to={m.link} className="group relative shrink-0 w-[80vw] md:w-[46vw] h-[68vh] overflow-hidden">
+            <Link key={m.name} to={linkFor(m)} className="group relative shrink-0 w-[80vw] md:w-[46vw] h-[68vh] overflow-hidden">
               <img src={m.img} alt={m.name} className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-110" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-black/20" />
               <div className="absolute top-6 left-6 right-6 flex justify-between font-body text-[11px] tracking-[0.3em] text-white/70">
@@ -191,27 +201,29 @@ function Rooms() {
                   to={r.path}
                   onMouseEnter={() => setActive(i)}
                   onFocus={() => setActive(i)}
-                  className="group flex items-baseline justify-between py-4 md:py-5"
+                  className="group flex items-center md:items-baseline justify-between gap-4 py-3 md:py-5"
                 >
                   <span className="flex items-baseline gap-5">
                     <span className="font-body text-[11px] tracking-[0.2em] text-muted-foreground w-6">{String(i + 1).padStart(2, '0')}</span>
                     <span
                       className={`font-heading text-3xl lg:text-[2.6rem] leading-none whitespace-nowrap transition-all duration-500 ${
-                        active === i ? 'italic translate-x-3 text-foreground' : 'text-foreground/35'
+                        active === i ? 'md:italic md:translate-x-3 text-foreground' : 'text-foreground md:text-foreground/35'
                       }`}
                     >
                       {r.name}
                     </span>
                   </span>
-                  <span className={`font-body text-[11px] tracking-[0.2em] transition-opacity duration-300 ${active === i ? 'opacity-100' : 'opacity-0'}`}>
+                  <span className={`hidden md:inline font-body text-[11px] tracking-[0.2em] transition-opacity duration-300 ${active === i ? 'opacity-100' : 'opacity-0'}`}>
                     {r.photos.length} PHOTOS →
                   </span>
+                  {/* Phones can't hover, so each room shows its own photo instead */}
+                  <img src={r.photos[0]?.src} alt="" loading="lazy" className="md:hidden w-16 h-16 object-cover shrink-0" />
                 </Link>
               </li>
             ))}
           </ul>
 
-          <div className="md:col-span-7 md:sticky md:top-28">
+          <div className="hidden md:block md:col-span-7 md:sticky md:top-28">
             <div className="relative aspect-[4/5] md:aspect-[5/6] overflow-hidden bg-muted">
               <AnimatePresence mode="popLayout">
                 <motion.img
@@ -254,7 +266,7 @@ function SwatchWall() {
   const ref = useRef(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
   const swatches = PRODUCTS.filter((p) => p.category === 'Porcelain Tile' && p.image).map((p) => ({ src: p.image, title: p.title }));
-  const total = PRODUCTS.length;
+  const total = Math.floor(PRODUCTS.length / 10) * 10; // shown as e.g. "100+"
   const cols = 5;
   const columns = Array.from({ length: cols }, (_, c) => swatches.filter((_, i) => i % cols === c));
   const speeds = [-180, 120, -260, 160, -140];

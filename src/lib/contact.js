@@ -7,4 +7,13 @@ export const CONTACT = {
   addressLines: ['Curate Tile & Design', '1699 Stutz Drive', 'Troy, MI 48084'],
   // Free form service endpoint (e.g. https://formspree.io/f/xxxx). If empty, the form opens an email instead.
   formEndpoint: '',
+  // Social accounts: paste each profile URL here. Icons only show for the ones filled in.
+  socials: {
+    instagram: '',
+    facebook: '',
+    pinterest: '',
+    linkedin: '',
+    houzz: '',
+    youtube: '',
+  },
 };

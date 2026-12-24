@@ -63,7 +63,7 @@ function MobileMenu({ onClose }) {
       exit={{ opacity: 0 }}
       className="fixed inset-0 z-40 bg-background overflow-y-auto"
     >
-      <div className="flex flex-col px-8 pt-28 pb-16 gap-2">
+      <div className="flex flex-col px-8 pt-28 pb-16">
         {navLinks.map((link, i) => {
           const isExpandable = expandable.includes(link.label);
           const isOpen = openSection === link.label;
@@ -79,7 +79,7 @@ function MobileMenu({ onClose }) {
                 <div>
                   <button
                     onClick={() => toggle(link.label)}
-                    className="w-full flex items-center gap-3 font-heading text-3xl tracking-[0.1em] uppercase font-semibold text-foreground py-2"
+                    className="w-full flex items-center gap-3 font-heading text-[2.5rem] leading-none font-light text-foreground py-4 border-b border-foreground/10"
                   >
                     <span className="flex-1 text-left">{link.label}</span>
                     <motion.span className="flex-shrink-0" animate={{ rotate: isOpen ? 180 : 0 }} transition={{ duration: 0.22 }}>
@@ -103,7 +103,7 @@ function MobileMenu({ onClose }) {
                 <Link
                   to={link.path}
                   onClick={onClose}
-                  className="block font-heading text-3xl tracking-[0.1em] uppercase font-semibold text-foreground py-2"
+                  className="block font-heading text-[2.5rem] leading-none font-light text-foreground py-4 border-b border-foreground/10"
                 >
                   {link.label}
                 </Link>

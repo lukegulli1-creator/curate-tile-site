@@ -16,7 +16,7 @@ export default function HeroSection() {
         <img src={HERO_IMAGE} alt="Luxury Italian porcelain interior" className="w-full h-full object-cover" />
       </motion.div>
 
-      <div className="relative z-20 h-full flex flex-col justify-end pb-16 md:pb-24 px-6 md:px-12 max-w-[1440px] mx-auto">
+      <div className="relative z-20 h-full flex flex-col justify-end pb-24 px-6 md:px-12 max-w-[1440px] mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
@@ -39,7 +39,7 @@ export default function HeroSection() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1.6, duration: 1 }}
-          className="absolute bottom-8 left-1/2 -translate-x-1/2"
+          className="absolute bottom-6 md:bottom-8 left-1/2 -translate-x-1/2"
         >
           <ChevronDown className="text-white/50 animate-bounce" size={24} />
         </motion.div>

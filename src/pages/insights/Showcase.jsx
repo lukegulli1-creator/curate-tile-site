@@ -34,6 +34,17 @@ export default function Showcase() {
 
       {/* Editorial Collage */}
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 py-16 md:py-24">
+        {EVENTS.length === 0 ? (
+          <motion.div {...fade()} className="py-24 text-center border border-secondary/40">
+            <span className="font-body text-[11px] tracking-[0.22em] text-muted-foreground uppercase block mb-4">
+              Coming Soon
+            </span>
+            <p className="font-heading text-2xl md:text-3xl font-light text-foreground/60 tracking-[0.04em]">
+              Showroom moments and installations will be featured here
+            </p>
+          </motion.div>
+        ) : (
+        <>
 
         {/* Feature event — full width editorial */}
         <motion.div {...fade()} className="mb-6">
@@ -112,6 +123,8 @@ export default function Showcase() {
           ))}
         </div>
 
+        </>
+        )}
       </div>
     </div>
   );

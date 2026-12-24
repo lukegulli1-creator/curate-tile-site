@@ -19,7 +19,8 @@ export default function Contact() {
     interest: 'General Inquiry',
     message: product ? `I'd like to learn more about ${product}.` : '',
   });
-  const [status, setStatus] = useState('idle'); // idle | sending | sent | error
+  const [status, setStatus] = useState('idle'); // idle | sending | sent | mailto | error
+  const [mailto, setMailto] = useState('');
 
   const updateField = (field, value) => setForm((f) => ({ ...f, [field]: value }));
 
@@ -31,8 +32,10 @@ export default function Contact() {
         `Name: ${form.name}`, `Email: ${form.email}`, form.phone && `Phone: ${form.phone}`,
         form.company && `Company: ${form.company}`, `Interest: ${form.interest}`, '', form.message,
       ].filter((l) => l !== false && l !== '').join('\n');
-      window.location.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent('Website inquiry — ' + form.interest)}&body=${encodeURIComponent(body)}`;
-      setStatus('sent');
+      const href = `mailto:${CONTACT.email}?subject=${encodeURIComponent('Website inquiry — ' + form.interest)}&body=${encodeURIComponent(body)}`;
+      setMailto(href);
+      window.location.href = href;
+      setStatus('mailto');
       return;
     }
     setStatus('sending');
@@ -47,6 +50,35 @@ export default function Contact() {
       setStatus('error');
     }
   };
+
+  if (status === 'mailto') {
+    return (
+      <div className="pt-20 md:pt-24 min-h-screen flex items-center justify-center">
+        <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="text-center px-6 max-w-md">
+          <div className="w-12 h-12 rounded-full border border-foreground flex items-center justify-center mx-auto mb-6">
+            <Mail size={20} />
+          </div>
+          <h2 className="font-heading text-3xl md:text-4xl font-light tracking-[0.04em] mb-4">One last step</h2>
+          <p className="font-body text-sm text-muted-foreground leading-relaxed">
+            Your email app should have opened with your message ready. Press send there and we will be in touch shortly.
+          </p>
+          <p className="font-body text-sm text-muted-foreground leading-relaxed mt-4">
+            Didn't open? Email us at{' '}
+            <a href={`mailto:${CONTACT.email}`} className="text-foreground underline underline-offset-4">{CONTACT.email}</a>{' '}
+            or call {CONTACT.phone}.
+          </p>
+          <div className="flex items-center justify-center gap-6 mt-8">
+            <a href={mailto} className="font-body text-[12px] tracking-[0.15em] uppercase border border-foreground px-6 py-3 hover:bg-foreground hover:text-background transition-all duration-300">
+              Open email again
+            </a>
+            <button onClick={() => setStatus('idle')} className="font-body text-[12px] tracking-[0.15em] uppercase text-muted-foreground hover:text-foreground">
+              Back to form
+            </button>
+          </div>
+        </motion.div>
+      </div>
+    );
+  }
 
   if (status === 'sent') {
     return (

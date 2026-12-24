@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
+import Link from '@/lib/SmartLink';
 import InspirationCarousel from '@/components/products/InspirationCarousel';
 import ProductDetail from '@/components/products/ProductDetail';
 import { PRODUCT_CATEGORIES, ACTIVE_CATEGORY_KEYS } from '@/lib/siteNav';
@@ -174,6 +175,12 @@ export default function DemoProducts() {
           <div className="py-32 text-center border border-foreground/10">
             <p className="font-heading italic text-3xl font-light text-foreground/60">New arrivals coming soon</p>
             <p className="font-body text-sm text-muted-foreground mt-3">Our curators are sourcing the finest materials for this collection.</p>
+            <Link
+              to={`/contact?product=${encodeURIComponent(label)}`}
+              className="inline-flex items-center gap-3 mt-8 font-body text-[12px] tracking-[0.18em] uppercase bg-foreground text-background px-8 py-4 hover:bg-[#2a2622] transition-colors"
+            >
+              Ask us about {label} <ArrowUpRight size={14} />
+            </Link>
           </div>
         ) : (
           <motion.div layout className="grid grid-cols-2 lg:grid-cols-4 gap-x-4 md:gap-x-6 gap-y-10 md:gap-y-14">

@@ -1,4 +1,5 @@
 import { useSearchParams } from 'react-router-dom';
+import Link from '@/lib/SmartLink';
 import ProductCard from '../components/products/ProductCard';
 import CategoryCards from '../components/products/CategoryCards';
 import InspirationCarousel from '../components/products/InspirationCarousel';
@@ -65,6 +66,12 @@ export default function Products() {
             <p className="font-body text-sm text-muted-foreground">
               Our curators are sourcing the finest materials for this collection.
             </p>
+            <Link
+              to={`/contact?product=${encodeURIComponent(activeLabel)}`}
+              className="inline-block mt-8 font-body text-[12px] tracking-[0.15em] uppercase border border-foreground px-8 py-4 hover:bg-foreground hover:text-background transition-all duration-300"
+            >
+              Ask us about {activeLabel}
+            </Link>
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">

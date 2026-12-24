@@ -3,11 +3,11 @@ import { Instagram, Facebook, Linkedin, Youtube } from 'lucide-react';
 import { CONTACT } from '@/lib/contact';
 
 const SOCIALS = [
-  { label: 'Instagram', href: 'https://instagram.com', icon: Instagram },
-  { label: 'Facebook', href: 'https://facebook.com', icon: Facebook },
+  { label: 'Instagram', href: CONTACT.socials.instagram, icon: Instagram },
+  { label: 'Facebook', href: CONTACT.socials.facebook, icon: Facebook },
   {
     label: 'Pinterest',
-    href: 'https://pinterest.com',
+    href: CONTACT.socials.pinterest,
     icon: null,
     svg: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
@@ -15,10 +15,10 @@ const SOCIALS = [
       </svg>
     ),
   },
-  { label: 'LinkedIn', href: 'https://linkedin.com', icon: Linkedin },
+  { label: 'LinkedIn', href: CONTACT.socials.linkedin, icon: Linkedin },
   {
     label: 'Houzz',
-    href: 'https://houzz.com',
+    href: CONTACT.socials.houzz,
     icon: null,
     svg: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
@@ -26,8 +26,10 @@ const SOCIALS = [
       </svg>
     ),
   },
-  { label: 'YouTube', href: 'https://youtube.com', icon: Youtube },
+  { label: 'YouTube', href: CONTACT.socials.youtube, icon: Youtube },
 ];
+
+const ACTIVE_SOCIALS = SOCIALS.filter((s) => s.href);
 
 export default function Footer() {
   return (
@@ -79,13 +81,14 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* ── Follow Us ── */}
+        {/* ── Follow Us (shows once real profile links are added in lib/contact.js) ── */}
+        {ACTIVE_SOCIALS.length > 0 && (
         <div className="mt-14 pt-10 border-t border-primary-foreground/10">
           <h4 className="font-body text-[11px] tracking-[0.22em] uppercase opacity-40 mb-6 text-center">
             Follow Us
           </h4>
           <div className="flex items-center justify-center gap-7">
-            {SOCIALS.map(({ label, href, icon: Icon, svg }) => (
+            {ACTIVE_SOCIALS.map(({ label, href, icon: Icon, svg }) => (
               <a
                 key={label}
                 href={href}
@@ -99,6 +102,7 @@ export default function Footer() {
             ))}
           </div>
         </div>
+        )}
 
         <div className="mt-10 pt-8 border-t border-primary-foreground/10 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="font-body text-[11px] opacity-30 tracking-[0.1em]">
