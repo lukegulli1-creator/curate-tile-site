@@ -1,21 +1,57 @@
 import { Outlet } from 'react-router-dom';
-import { useRef } from 'react';
-import { motion, useScroll, useTransform } from 'framer-motion';
+import { useLayoutEffect, useRef, useState } from 'react';
+import { motion } from 'framer-motion';
 import Navbar from '../Navbar';
 import Footer from '../Footer';
 import Link from '@/lib/SmartLink';
 
 // Layout for the hidden /demo preview: same navbar, plus a giant wordmark band
 // over the usual footer and a small "Demo preview" tag.
-function Wordmark() {
-  const ref = useRef(null);
-  const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end end'] });
-  const x = useTransform(scrollYProgress, [0, 1], ['-12%', '0%']);
+
+/** "CURATE TILE" sized to fill exactly the content width — never cut off. */
+function FitWordmark() {
+  const box = useRef(null);
+  const text = useRef(null);
+  const [size, setSize] = useState(null);
+  useLayoutEffect(() => {
+    const fit = () => {
+      if (!box.current || !text.current) return;
+      text.current.style.fontSize = '100px';
+      const w = text.current.getBoundingClientRect().width;
+      setSize((box.current.clientWidth / w) * 100);
+    };
+    fit();
+    document.fonts?.ready.then(fit);
+    window.addEventListener('resize', fit);
+    return () => window.removeEventListener('resize', fit);
+  }, []);
   return (
-    <div ref={ref} className="bg-foreground text-background overflow-hidden pt-24 md:pt-32 border-b border-background/10">
-      <div className="max-w-[1440px] mx-auto px-6 md:px-12 flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
+    <div className="max-w-[1440px] mx-auto px-6 md:px-12">
+      <div ref={box} className="w-full overflow-hidden pb-2 md:pb-4">
+        <motion.span
+          ref={text}
+          initial={{ y: '40%', opacity: 0 }}
+          whileInView={{ y: 0, opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
+          style={size ? { fontSize: `${size}px` } : { fontSize: '100px', visibility: 'hidden' }}
+          className="inline-block font-heading font-light uppercase whitespace-nowrap leading-[1.05] tracking-[0.02em] text-background/[0.09] select-none"
+          aria-hidden="true"
+        >
+          Curate Tile
+        </motion.span>
+      </div>
+    </div>
+  );
+}
+
+function Wordmark() {
+  return (
+    <div className="bg-foreground text-background overflow-hidden pt-24 md:pt-32 border-b border-background/10">
+      <div className="max-w-[1440px] mx-auto px-6 md:px-12 flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10 md:mb-14">
         <p className="font-heading font-light text-3xl md:text-5xl leading-[1.1] max-w-xl">
-          Let's create something <em className="italic text-[#c9b291]">extraordinary.</em>
+          Let's <span className="uppercase tracking-[0.12em] text-[#c9b291]">curate</span> something{' '}
+          <em className="italic">extraordinary.</em>
         </p>
         <Link
           to="/contact"
@@ -24,12 +60,7 @@ function Wordmark() {
           Start a project
         </Link>
       </div>
-      <motion.p
-        style={{ x }}
-        className="font-heading font-light uppercase whitespace-nowrap leading-[0.8] tracking-[0.02em] text-[22vw] text-background/[0.08] select-none"
-      >
-        Curate Tile
-      </motion.p>
+      <FitWordmark />
     </div>
   );
 }
@@ -43,7 +74,7 @@ export default function DemoLayout() {
       </main>
       <Wordmark />
       <Footer />
-      <div className="fixed bottom-4 left-4 z-50 font-body text-[10px] tracking-[0.2em] uppercase bg-foreground/85 text-background px-3 py-1.5 rounded-full backdrop-blur pointer-events-none">
+      <div className="fixed bottom-4 left-4 z-[35] font-body text-[10px] tracking-[0.2em] uppercase bg-foreground/85 text-background px-3 py-1.5 rounded-full backdrop-blur pointer-events-none">
         Demo preview
       </div>
     </div>
