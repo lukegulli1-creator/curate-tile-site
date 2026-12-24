@@ -18,6 +18,14 @@ export const BATHROOMS = [
   nw('009-bathrooms-eux-cloudy-bianco-polished', "EUX Cloudy Bianco Polished — bath and shower"),
   client('bathrooms-gem-glass-0872', "Glass bathtub against a book-matched onyx wall"),
   nw('024-bathrooms-toil-crema-polished', "Étoile Crème Polished — double vanity"),
+  sicis('bath-p22', "SICIS — purple mosaic bathroom"),
+  sicis('bath-p41', "SICIS Gem Glass Boulder — backlit bath wall"),
+  sicis('bath-p42', "SICIS Electric Marble Cal Gold — bathroom"),
+  sicis('bath-p76', "SICIS Elisyan Bath Collection — vanity"),
+  sicis('bath-p77', "SICIS Elisyan Bath Collection — blue onyx wall"),
+  sicis('bath-p82', "SICIS Elisyan Bath Collection — bath"),
+  sicis('bath-p135', "SICIS Orientale — mosaic dressing room"),
+  sicis('bath-p139', "SICIS Papillons — butterfly mosaic bathroom"),
 ];
 
 export const COMMERCIAL = [
@@ -29,6 +37,12 @@ export const COMMERCIAL = [
   nw('041-commerical-patta-guyana', "Ghiaia and Pisé Melange — reception"),
   client('commercial-7', "Curate Tile commercial — hotel lobby"),
   nw('080-gem-glass-mosaics-commercial-photo', "SICIS Gem Glass — blue mosaic spa"),
+  sicis('bath-p5', "SICIS Glimmer Watermelon — boutique"),
+  sicis('bath-p13', "SICIS Glimmer Grapefruit — spa lounge"),
+  sicis('bath-p97', "SICIS Natural Flamingo — butterfly mosaic"),
+  sicis('bath-p141', "SICIS Vetrite Papiro Rust — lobby"),
+  sicis('focal-p248', "SICIS Jakuchu — mosaic gallery hall"),
+  sicis('com-p28', "SICIS Cosmati — mosaic floor"),
 ];
 
 export const POOLS = [
@@ -40,6 +54,8 @@ export const POOLS = [
   client('pools', "Curate Tile pool installation"),
   client('pools-section', "Curate Tile pool installation"),
   client('pools-6', "Curate Tile pool installation"),
+  sicis('bath-p101', "SICIS Flower Power — mosaic spa pool"),
+  sicis('pool-p10', "SICIS marine installation — yacht pool"),
 ];
 
 export const STATEMENT_WALLS = [
@@ -51,6 +67,12 @@ export const STATEMENT_WALLS = [
   client('sicoro-focal-wall', "Sicoro Breche Polished and Sicoro Poll Mat — dining room feature wall"),
   client('focal-wall-indo-steel', "Indo Steel Mat — curved-line feature wall"),
   nw('072-focal-walls-toil-symphonie', "Étoile Symphonie — marble focal wall"),
+  sicis('focal-p31', "SICIS Art Couture — blue mosaic wall"),
+  sicis('focal-p122', "SICIS Decorative Vetrite Decart — feature wall"),
+  sicis('focal-p186', "SICIS Flower Power — floral mosaic wall"),
+  sicis('focal-p190', "SICIS Flower Power — lily mosaic wall"),
+  sicis('floor-p58', "SICIS Flower Power — orchid mosaic floor"),
+  sicis('floor-p149', "SICIS Wonderful — patterned mosaic floor"),
 ];
 
 export const KITCHENS = [
@@ -62,6 +84,7 @@ export const KITCHENS = [
   sicis('kit-p12', "SICIS San Marco / Rialto kitchen"),
   nw('103-kitchen-aux-travertine-oro', "Aux Travertine Oro — dining niche"),
   nw('102-kitchens-yamuna', "Yamuna — kitchen counter and backsplash"),
+  sicis('floor-p42', "SICIS Cosmati — dining room floor"),
 ];
 
 export const OUTDOOR = [
@@ -101,6 +124,15 @@ export const LIVING_ROOMS = [
   nw('104-living-room-focal-walls-aux-calcolo-city', "Aux Calcolo City and Stone Montpellier — living room"),
   nw('109-living-room-focal-wall-aux-bisque-silk', "Aubisque and Stone Jura — living room"),
   nw('105-living-room-focal-walls-aux-travertine-oro-mat', "Gold Travertine — living room"),
+  sicis('focal-p68', "SICIS Gem Glass Boulder — living room"),
+  sicis('focal-p81', "SICIS Electric Marble Cal Silver — living room"),
+  sicis('focal-p150', "SICIS — dining room"),
+  sicis('focal-p278', "SICIS — living room"),
+  sicis('focal-p285', "SICIS — living room"),
+  sicis('focal-p304', "SICIS Electric Marble Marquinia Black — living room"),
+  sicis('focal-p420', "SICIS Wonderful — living room"),
+  sicis('floor-p51', "SICIS Cosmati — living room floor"),
+  sicis('floor-p101', "SICIS SiciStone — furnishings"),
 ];
 
 export const STAIRS = [
