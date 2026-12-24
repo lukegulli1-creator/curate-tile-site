@@ -79,6 +79,7 @@ export const BEDROOMS = [
   client('living-ase-corallo-glossy-cemento-matter-webp', "Florim Corallo Glossy / Cemento Matte — statement bedroom wall"),
   nw('006-bathrooms-focal-walls-onice-blanche', "Onyx Blanche — bedroom feature wall"),
   nw('172-bedrooms-focal-walls', "Pisé Limo, Argilla and Sabbia — bedroom"),
+  sicis('focal-p353', "SICIS Vetrite Pergamino Grey — bedroom"),
 ];
 
 export const ART = [
@@ -86,6 +87,9 @@ export const ART = [
   sicis('out-p33', "SICIS art installation — The One Marble"),
   nw('082-gem-glass-mosaic-art-category-bathroom', "SICIS Gem Glass — lotus mosaic"),
   nw('092-gem-glass-slab-art-category', "SICIS Gem Glass — jungle slab door panels"),
+  sicis('focal-p38', "SICIS Art Couture — painted dome ceiling"),
+  sicis('com-p28', "SICIS Cosmati — mosaic floor"),
+  sicis('floor-p43', "SICIS Cosmati — mosaic floor and staircase"),
 ];
 
 export const LIVING_ROOMS = [
@@ -103,6 +107,7 @@ export const STAIRS = [
   nw('162-stairs-eternal-gold-a-b', "Eternal Gold — staircase"),
   client('stairs-eux-f-fiocco-polished', "Etech Fiocco Polished — staircase"),
   client('stairs-sen-grigio-fossil', "Sen Grigio Fossil Mat — staircase"),
+  sicis('focal-p90', "SICIS Gem Glass Cave — spiral staircase"),
 ];
 
 // Galleria page → its photos (used for the menu, the Galleria overview and covers).
