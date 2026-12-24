@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from 'framer-motion';
-import { Link } from 'react-router-dom';
+import Link from '@/lib/SmartLink';
 
 const INSIGHTS_PAGES = [
   { label: 'Showcase', path: '/insights/showcase' },

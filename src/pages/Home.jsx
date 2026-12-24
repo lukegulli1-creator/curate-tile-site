@@ -1,6 +1,6 @@
 // Homepage: hero, then the philosophy, collection, rooms, library, inspiration and invitation sections.
 import { useLayoutEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import Link from '@/lib/SmartLink';
 import { motion, useScroll, useTransform, AnimatePresence, useSpring } from 'framer-motion';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import HeroSection from '../components/home/HeroSection';

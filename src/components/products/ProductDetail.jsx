@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { X, ArrowRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Link } from 'react-router-dom';
+import Link from '@/lib/SmartLink';
 
 const specs = (product) => [
   { label: 'Finish', value: product.finish },

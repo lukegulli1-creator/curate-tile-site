@@ -4,7 +4,8 @@ import GalleryMegaMenu from './GalleryMegaMenu';
 
 const LOGO_MARK = '/images/site/logo-mark-dark.png';
 import InsightsEventsMegaMenu from './InsightsEventsMegaMenu';
-import { Link, useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
+import Link, { stripDemo } from '@/lib/SmartLink';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { PRODUCTS_LINKS, GALLERY_LINKS } from '@/lib/siteNav';
@@ -133,7 +134,8 @@ export default function Navbar() {
 
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
-  const isHome = location.pathname === '/';
+  const pathname = stripDemo(location.pathname);
+  const isHome = pathname === '/';
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 60);
@@ -191,13 +193,13 @@ export default function Navbar() {
           <nav className="hidden md:flex items-center gap-10">
             {navLinks.map((link) => {
               if (link.label === 'Products')
-                return dropdown(link, megaOpen, openMega, closeMega, ProductsMegaMenu, location.pathname === link.path);
+                return dropdown(link, megaOpen, openMega, closeMega, ProductsMegaMenu, pathname === link.path);
               if (link.label === 'Galleria')
-                return dropdown(link, galleryOpen, openGallery, closeGallery, GalleryMegaMenu, location.pathname.startsWith('/gallery'));
+                return dropdown(link, galleryOpen, openGallery, closeGallery, GalleryMegaMenu, pathname.startsWith('/gallery'));
               if (link.label === 'Insights & Events')
-                return dropdown(link, insightsOpen, openInsights, closeInsights, InsightsEventsMegaMenu, location.pathname.startsWith('/insights'));
+                return dropdown(link, insightsOpen, openInsights, closeInsights, InsightsEventsMegaMenu, pathname.startsWith('/insights'));
               return (
-                <Link key={link.path} to={link.path} className={linkClass(location.pathname === link.path)}>
+                <Link key={link.path} to={link.path} className={linkClass(pathname === link.path)}>
                   {link.label}
                 </Link>
               );

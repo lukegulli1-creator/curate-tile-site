@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import Link from '@/lib/SmartLink';
 import { Instagram, Facebook, Linkedin, Youtube } from 'lucide-react';
 import { CONTACT } from '@/lib/contact';
 

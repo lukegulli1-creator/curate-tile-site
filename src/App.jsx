@@ -3,6 +3,12 @@ import PageNotFound from './lib/PageNotFound';
 import ScrollToTop from './components/ScrollToTop';
 import Layout from './components/Layout';
 import Home from './pages/Home';
+import DemoLayout from './components/demo/DemoLayout';
+import DemoProducts from './pages/demo/DemoProducts';
+import { DemoGalleryIndex, DemoGalleryRoom } from './pages/demo/DemoGallery';
+import DemoAbout from './pages/demo/DemoAbout';
+import DemoContact from './pages/demo/DemoContact';
+import { DemoShowcase, DemoShowcaseDetail, DemoEvents, DemoArticles } from './pages/demo/DemoInsights';
 import Products from './pages/Products';
 import Gallery from './pages/Gallery';
 import About from './pages/About';
@@ -49,6 +55,19 @@ export default function App() {
           <Route path="/insights/events" element={<Events />} />
           <Route path="/insights/insights" element={<InsightsPage />} />
           <Route path="/insights/showcase/:id" element={<ShowcaseDetail />} />
+        </Route>
+        {/* Hidden redesign preview — not linked from the real site */}
+        <Route path="/demo" element={<DemoLayout />}>
+          <Route index element={<Home />} />
+          <Route path="products" element={<DemoProducts />} />
+          <Route path="gallery" element={<DemoGalleryIndex />} />
+          <Route path="gallery/:room" element={<DemoGalleryRoom />} />
+          <Route path="about" element={<DemoAbout />} />
+          <Route path="contact" element={<DemoContact />} />
+          <Route path="insights/showcase" element={<DemoShowcase />} />
+          <Route path="insights/showcase/:id" element={<DemoShowcaseDetail />} />
+          <Route path="insights/events" element={<DemoEvents />} />
+          <Route path="insights/insights" element={<DemoArticles />} />
         </Route>
         <Route path="*" element={<PageNotFound />} />
       </Routes>
