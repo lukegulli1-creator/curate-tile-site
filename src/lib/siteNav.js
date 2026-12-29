@@ -13,7 +13,7 @@ export const PRODUCT_CATEGORIES = [
   { cat: 'Pool Applications', menu: 'Pool Tiles & Mosaic', card: 'Pool Applications', sub: 'Pool Tiles & Mosaic', image: '/images/client/pools.jpg' },
   { cat: 'Cladding', menu: 'Cladding', card: 'Cladding', sub: 'Interior & Exterior Walls', image: '/images/client/cladding.jpg' },
   { cat: 'Custom Borders & Medallions', menu: 'Custom Borders & Medallions', card: 'Custom Borders & Medallions', sub: 'Bespoke Inlays', image: IMG + '4ba6b2ccf_generated_d4020b39.jpg' },
-  { cat: 'Custom Furnishing & Lighting', menu: 'Custom Furnishing & Lighting', card: 'Custom Furnishing & Lighting', sub: 'European Ateliers', image: IMG + '0d896e5b0_generated_image.jpg' },
+  { cat: 'Furnishing & Lighting', menu: 'Furnishing & Lighting', card: 'Furnishing & Lighting', sub: 'European Ateliers', image: IMG + '0d896e5b0_generated_image.jpg' },
 ];
 
 export const ACTIVE_CATEGORY_KEYS = PRODUCT_CATEGORIES.map((c) => c.cat);

@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import ProductsMegaMenu from './ProductsMegaMenu';
 import GalleryMegaMenu from './GalleryMegaMenu';
 
-const LOGO_MARK = '/images/site/logo-mark-dark.png';
+const LOGO_MARK = '/images/site/logo-cf-dark.png';
 import InsightsEventsMegaMenu from './InsightsEventsMegaMenu';
 import { useLocation } from 'react-router-dom';
 import Link, { stripDemo } from '@/lib/SmartLink';
@@ -179,7 +179,7 @@ export default function Navbar() {
           <Link to="/" className="flex items-center gap-3">
             <span
               aria-hidden="true"
-              className="block w-8 h-7 md:w-10 md:h-9 bg-current"
+              className="block w-8 h-9 md:w-10 md:h-[2.85rem] bg-current"
               style={{
                 WebkitMask: `url(${LOGO_MARK}) center / contain no-repeat`,
                 mask: `url(${LOGO_MARK}) center / contain no-repeat`,

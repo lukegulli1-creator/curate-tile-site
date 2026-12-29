@@ -103,7 +103,7 @@ export default function DemoContact() {
             </div>
           </div>
           <p className="font-body text-[12px] text-white/60 leading-relaxed border-t border-white/15 pt-6">
-            By appointment · Private viewings available Monday through Saturday.
+            By appointment · Private viewings available Monday through Friday.
           </p>
         </div>
       </div>
@@ -133,7 +133,7 @@ export default function DemoContact() {
           </motion.div>
         ) : (
           <>
-            <Eyebrow>Get in Touch</Eyebrow>
+            <Eyebrow>Contact Us</Eyebrow>
             <MaskTitle lines={["Let's talk", <>about your <em className="italic">space.</em></>]} className="font-heading font-light text-[3rem] md:text-[5.2rem] leading-[1] mt-6" />
 
             <form onSubmit={submit} className="mt-14 space-y-8">

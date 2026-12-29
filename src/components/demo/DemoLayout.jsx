@@ -5,8 +5,7 @@ import Navbar from '../Navbar';
 import Footer from '../Footer';
 import Link from '@/lib/SmartLink';
 
-// Layout for the hidden /demo preview: same navbar, plus a giant wordmark band
-// over the usual footer and a small "Demo preview" tag.
+// Site layout (the redesign, live since 12/29/26): navbar, page, giant wordmark band, footer.
 
 /** "CURATE TILE" sized to fill exactly the content width — never cut off. */
 function FitWordmark() {
@@ -74,9 +73,6 @@ export default function DemoLayout() {
       </main>
       <Wordmark />
       <Footer />
-      <div className="fixed bottom-4 left-4 z-[35] font-body text-[10px] tracking-[0.2em] uppercase bg-foreground/85 text-background px-3 py-1.5 rounded-full backdrop-blur pointer-events-none">
-        Demo preview
-      </div>
     </div>
   );
 }

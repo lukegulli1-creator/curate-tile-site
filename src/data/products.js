@@ -735,7 +735,7 @@ export const PRODUCTS = [
   {
     "id": "sicis-furnishings",
     "title": "SICIS Furnishings",
-    "category": "Custom Furnishing & Lighting",
+    "category": "Furnishing & Lighting",
     "description": "Furniture and lighting from SICIS, made to order.",
     "image": "/images/client/sicis/focal-p353.jpg",
     "collection": "SICIS",

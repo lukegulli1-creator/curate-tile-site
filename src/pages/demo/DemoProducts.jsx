@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useEffect, useState } from 'react';
+import { useLocation, useSearchParams } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
 import Link from '@/lib/SmartLink';
@@ -7,39 +7,9 @@ import InspirationCarousel from '@/components/products/InspirationCarousel';
 import ProductDetail from '@/components/products/ProductDetail';
 import { PRODUCT_CATEGORIES, ACTIVE_CATEGORY_KEYS } from '@/lib/siteNav';
 import { PRODUCTS, INSPIRATION } from '@/data/products';
-import { Reveal, Eyebrow, EASE, GOLD, NextUp } from '@/components/demo/kit';
+import { EASE, NextUp } from '@/components/demo/kit';
 
 const inCat = (p, cat) => p.category === cat || (p.alsoIn || []).includes(cat);
-
-function CategoryCard({ cat, count, active, index, onSelect }) {
-  return (
-    <motion.button
-      initial={{ opacity: 0, y: 30 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
-      transition={{ delay: (index % 3) * 0.08, duration: 0.9, ease: EASE }}
-      onClick={onSelect}
-      className={`group relative overflow-hidden text-left aspect-[3/4] md:aspect-[4/5] ${active ? 'ring-1 ring-offset-4 ring-offset-background ring-foreground' : ''}`}
-    >
-      <img src={cat.image} alt={cat.card} className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-110" />
-      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-black/10 transition-opacity duration-500 group-hover:opacity-90" />
-      <div className="absolute top-4 left-4 right-4 flex justify-between font-body text-[10px] tracking-[0.25em] text-white/70">
-        <span>{String(index + 1).padStart(2, '0')}</span>
-        <span>{count > 0 ? `${count} ${count === 1 ? 'PRODUCT' : 'PRODUCTS'}` : 'COMING SOON'}</span>
-      </div>
-      <div className="absolute bottom-0 left-0 right-0 p-5 md:p-7">
-        <p className="font-body text-[10px] tracking-[0.22em] uppercase text-white/60 mb-2">{cat.sub}</p>
-        <div className="flex items-end justify-between gap-3">
-          <p className="font-heading text-white font-light text-2xl md:text-[2.1rem] leading-[1.02]">{cat.card}</p>
-          <span className="shrink-0 w-9 h-9 rounded-full border border-white/40 flex items-center justify-center text-white transition-all duration-500 group-hover:bg-white group-hover:text-black group-hover:rotate-45">
-            <ArrowUpRight size={15} />
-          </span>
-        </div>
-        <span className="block h-px mt-5 origin-left transition-transform duration-700 scale-x-0 group-hover:scale-x-100" style={{ background: GOLD, transform: active ? 'scaleX(1)' : undefined }} />
-      </div>
-    </motion.button>
-  );
-}
 
 /** Swatch card: hovering crossfades from the tile itself to the tile installed in a room. */
 function ProductTile({ product, index, onOpen }) {
@@ -82,6 +52,18 @@ export default function DemoProducts() {
   const active = params.get('category') || 'All';
   const [open, setOpen] = useState(null);
   const setActive = (cat) => (cat === 'All' ? setParams({}) : setParams({ category: cat }));
+  const location = useLocation();
+
+  // Choosing a category (from the Products menu or a homepage card) lands right on its products.
+  useEffect(() => {
+    if (!params.get('category')) return;
+    const t = setTimeout(() => {
+      const el = document.getElementById('collection-top');
+      const nav = window.innerWidth >= 768 ? 84 : 72;
+      if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - nav, behavior: 'auto' });
+    }, 80);
+    return () => clearTimeout(t);
+  }, [location.key]);
 
   const visible = PRODUCTS.filter((p) => ACTIVE_CATEGORY_KEYS.includes(p.category));
   const list = (active === 'All' ? visible : visible.filter((p) => inCat(p, active))).map((p) =>
@@ -97,39 +79,8 @@ export default function DemoProducts() {
     <div className="bg-background">
       <InspirationCarousel slides={slides} />
 
-      {/* Category cards */}
-      <section className="max-w-[1440px] mx-auto px-6 md:px-12 pt-24 md:pt-32 pb-16">
-        <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 md:mb-16">
-          <Reveal>
-            <Eyebrow>Browse by Category</Eyebrow>
-            <h2 className="font-heading font-light text-5xl md:text-7xl leading-[1.02] mt-5">
-              Find your <em className="italic">surface.</em>
-            </h2>
-          </Reveal>
-          <Reveal delay={0.1}>
-            <p className="font-body text-sm text-foreground/65 max-w-sm leading-relaxed">
-              Choose a category to filter the collection below. Hover any product to see it installed.
-            </p>
-          </Reveal>
-        </div>
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-5">
-          {PRODUCT_CATEGORIES.map((c, i) => (
-            <CategoryCard
-              key={c.cat}
-              cat={c}
-              index={i}
-              count={visible.filter((p) => inCat(p, c.cat)).length}
-              active={active === c.cat}
-              onSelect={() => {
-                setActive(active === c.cat ? 'All' : c.cat);
-                setTimeout(() => document.getElementById('collection')?.scrollIntoView({ behavior: 'smooth' }), 50);
-              }}
-            />
-          ))}
-        </div>
-      </section>
-
       {/* Sticky filter bar */}
+      <div id="collection-top" aria-hidden />
       <div id="collection" className="sticky top-[72px] md:top-[84px] z-30 bg-background/85 backdrop-blur-md border-y border-foreground/10 scroll-mt-24">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 py-3 flex items-center gap-2 overflow-x-auto no-scrollbar">
           {['All', ...PRODUCT_CATEGORIES.map((c) => c.cat)].map((cat) => {

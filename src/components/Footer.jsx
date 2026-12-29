@@ -35,40 +35,24 @@ export default function Footer() {
   return (
     <footer className="bg-foreground text-primary-foreground">
       <div className="max-w-[1440px] mx-auto px-6 md:px-12 py-16 md:py-24">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8">
-          <div className="md:col-span-1">
-            <h3 className="font-heading text-2xl md:text-3xl tracking-[0.1em] uppercase font-semibold mb-6">
-              Curate Tile
-            </h3>
-            <p className="font-body text-sm leading-relaxed opacity-80 max-w-xs">
-              Italian porcelain, glass mosaics, and architectural surfaces — curated for
-              the world's most discerning interiors.
-            </p>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-8 items-start">
+          {/* Logo in place of the name and tagline (Wendy, 12/29) */}
+          <div>
+            <Link to="/" aria-label="Curate Tile home" className="inline-block">
+              <img src="/images/site/logo-cf-light.png" alt="Curate Tile" className="h-20 md:h-24 w-auto" />
+            </Link>
           </div>
 
-          <div>
-            <h4 className="font-body text-[11px] tracking-[0.2em] uppercase opacity-40 mb-6">
-              Navigate
-            </h4>
-            <div className="flex flex-col gap-3">
-              {['Home', 'Products', 'Galleria', 'About', 'Contact'].map((item) => (
-                <Link
-                  key={item}
-                  to={item === 'Home' ? '/' : item === 'Galleria' ? '/gallery' : `/${item.toLowerCase()}`}
-                  className="font-body text-sm opacity-85 hover:opacity-100 transition-opacity"
-                >
-                  {item}
-                </Link>
-              ))}
-            </div>
-          </div>
-
-          <div>
+          <div className="md:justify-self-end">
             <h4 className="font-body text-[11px] tracking-[0.2em] uppercase opacity-40 mb-6">
               Contact
             </h4>
             <div className="space-y-3 font-body text-sm opacity-85">
-              <p>{CONTACT.locationShort}</p>
+              <address className="not-italic leading-relaxed">
+                {CONTACT.addressLines.map((line) => (
+                  <span key={line} className="block">{line}</span>
+                ))}
+              </address>
               <p>{CONTACT.email}</p>
               <p>{CONTACT.phone}</p>
             </div>

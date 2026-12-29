@@ -101,7 +101,7 @@ export default function Contact() {
     <div className="pt-20 md:pt-24 min-h-screen">
       <div className="max-w-[1440px] mx-auto px-6 md:px-12">
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="py-12 md:py-16">
-          <h1 className="font-heading text-4xl md:text-6xl font-normal tracking-[0.04em]">Get In Touch</h1>
+          <h1 className="font-heading text-4xl md:text-6xl font-normal tracking-[0.04em]">Contact Us</h1>
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-20 pb-16 md:pb-24">
@@ -214,7 +214,7 @@ export default function Contact() {
               <div className="border-t border-secondary/60 pt-8 mt-8">
                 <p className="font-heading text-xl font-light tracking-[0.03em] mb-2">By Appointment</p>
                 <p className="font-body text-sm text-foreground/70 leading-relaxed">
-                  Private viewings available Monday through Saturday.
+                  Private viewings available Monday through Friday.
                   Contact us to arrange your personal consultation.
                 </p>
               </div>

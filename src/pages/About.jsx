@@ -70,69 +70,6 @@ export default function About() {
         </div>
       </section>
 
-      {/* ── What We Curate ── */}
-      <section className="bg-foreground text-primary-foreground py-16 md:py-24">
-        <div className="max-w-[1440px] mx-auto px-6 md:px-12">
-          <motion.div {...fade()} className="mb-14">
-            <span className="font-body text-[11px] tracking-[0.2em] uppercase opacity-40 block mb-4">
-              [02] What We Curate
-            </span>
-            <h2 className="font-heading text-3xl md:text-5xl font-normal tracking-[0.04em] max-w-xl leading-[1.2]">
-              A Complete Language of Surface
-            </h2>
-          </motion.div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-0 border-t border-white/10">
-            {CURATED_ITEMS.map((item, i) => (
-              <motion.div
-                key={item.label}
-                {...fade(i * 0.07)}
-                className="border-b border-r border-white/10 p-8 last:border-r-0"
-              >
-                <p className="font-body text-[10px] tracking-[0.2em] uppercase opacity-40 mb-3">
-                  {String(i + 1).padStart(2, '0')}
-                </p>
-                <h3 className="font-heading text-xl font-light tracking-[0.03em] mb-3">
-                  {item.label}
-                </h3>
-                <p className="font-body text-[12px] text-white/50 leading-[1.8]">
-                  {item.desc}
-                </p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── Experience the Collection ── */}
-      <section className="relative overflow-hidden">
-        <div className="absolute inset-0">
-          <img src={IMG_COLLECTION} alt="Experience the collection" className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-black/60" />
-        </div>
-        <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12 py-24 md:py-36">
-          <motion.div {...fade()} className="max-w-2xl">
-            <span className="font-body text-[11px] tracking-[0.2em] uppercase text-white/40 block mb-6">
-              [03] Experience the Collection
-            </span>
-            <h2 className="font-heading text-4xl md:text-6xl font-light text-white tracking-[0.04em] leading-[1.1] mb-8">
-              Explore Materials
-              <br />
-              Designed to Endure
-            </h2>
-            <p className="font-body text-sm text-white/80 leading-[1.9] max-w-lg mb-10">
-              Our showroom is an invitation — to architects, interior designers, developers, and homeowners who understand that the right material transforms a project. Discover our full collection and explore the design possibilities in person.
-            </p>
-            <Link
-              to="/contact"
-              className="inline-flex items-center gap-4 font-body text-[12px] tracking-[0.15em] uppercase bg-white text-foreground px-10 py-5 hover:bg-secondary transition-all duration-300"
-            >
-              <span>Schedule a Private Consultation</span>
-              <ArrowRight size={14} />
-            </Link>
-          </motion.div>
-        </div>
-      </section>
-
     </div>
   );
 }
