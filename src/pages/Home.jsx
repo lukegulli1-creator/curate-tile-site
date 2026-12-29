@@ -50,11 +50,11 @@ function Manifesto() {
   );
 }
 
-/* ───────────────────────── 2. The Collection: pinned horizontal scroll ───────────────────────── */
+/* ───────────────────────── 2. Curated Collections: pinned horizontal scroll ───────────────────────── */
 const MATERIALS = [
   {
     name: 'Porcelain Tile',
-    line: 'Marble-inspired, stone-inspired and terrazzo porcelain in every finish.',
+    line: 'Marble, stone, wood, cement and metal-inspired porcelain.',
     img: '/images/client/new/110-living-rooms-great-room-toil-crema-polished.jpg',
     link: '/products?category=Porcelain+Tile',
   },
@@ -115,13 +115,13 @@ function useIsPhone() {
 
 function CollectionIntro({ hint }) {
   return (
-    <div className="shrink-0 w-[80vw] md:w-[34vw] pr-6 snap-start">
-      <span className="font-body text-[11px] tracking-[0.3em] uppercase text-background/50">The Collection</span>
-      <h2 className="font-heading font-light text-5xl md:text-7xl leading-[1.02] mt-6">
-        Six worlds
+    <div className="shrink-0 w-[80vw] md:w-[40vw] pr-6 snap-start">
+      <h2 className="font-heading font-normal text-[3.4rem] md:text-7xl lg:text-8xl leading-[0.98] tracking-[-0.01em]">
+        Curated
         <br />
-        <em className="italic text-[#c9b291]">of surface.</em>
+        Collections
       </h2>
+      <p className="font-heading italic text-4xl md:text-5xl lg:text-6xl text-[#c9b291] mt-4 leading-none">Get inspired.</p>
       <p className="font-body text-sm text-background/60 mt-8 max-w-xs leading-relaxed">{hint}</p>
     </div>
   );
