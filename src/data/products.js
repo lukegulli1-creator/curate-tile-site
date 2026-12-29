@@ -6,6 +6,7 @@ export const PRODUCTS = [
     "id": "etech-fiocco",
     "title": "Etech Fiocco",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "A terrazzo-look porcelain in warm grey, flecked with fine stone chips — refined and versatile on floors, walls and stairs.",
     "image": "/images/client/etech-fiocco-mptv-porcelain-tile.jpg",
     "hero": "/images/client/etech-f-fiocco-polished-installed-photo-for-image-carousel.jpg",
@@ -24,6 +25,7 @@ export const PRODUCTS = [
     "id": "eux-menta",
     "title": "EUX Menta Polished",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "A polished porcelain with the dramatic banding of onyx — layers of green, amber and cream that make a striking statement.",
     "image": "/images/client/eux-menta-polished-porcelain-tile.jpg",
     "hero": "/images/client/eux-menta-polished-porcelain-tile-image-of-it-installed-for-image-carousel.jpg",
@@ -39,6 +41,7 @@ export const PRODUCTS = [
     "id": "patta-guyana",
     "title": "Patta Guyana Mat",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "A matte porcelain in soft grey with a subtle, natural texture for calm, timeless interiors.",
     "image": "/images/client/patta-guyana-mat-porcelain-tile.jpg",
     "finish": "Matte",
@@ -49,6 +52,7 @@ export const PRODUCTS = [
     "id": "terra-tundra",
     "title": "Terra M Tundra Polished",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Marble-inspired porcelain with large cream and taupe stone fragments, dark inclusions and warm amber veining.",
     "image": "/images/client/terra-tundra-polished.jpg",
     "hero": "/images/client/terra-tundra-installed-vanity.jpg",
@@ -67,6 +71,7 @@ export const PRODUCTS = [
     "id": "sicoro-breche",
     "title": "Sicoro Breche Polished",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Marble-inspired porcelain with a bright white ground and bold rust and charcoal breccia veining.",
     "image": "/images/client/sicoro-breche-polished.jpg",
     "hero": "/images/client/sicoro-breche-installed-lounge.jpg",
@@ -81,6 +86,7 @@ export const PRODUCTS = [
     "id": "sicoro-poll",
     "title": "Sicoro Poll Mat",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Marble-inspired porcelain with dramatic swirls of charcoal, brown, white and soft green.",
     "image": "/images/client/sicoro-poll-mat.jpg",
     "hero": "/images/client/sicoro-poll-mat-bedroom.jpg",
@@ -95,6 +101,7 @@ export const PRODUCTS = [
     "id": "marquinia-classico",
     "title": "Marquinia Classico Polished",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "alsoIn": [
       "Slabs"
     ],
@@ -117,6 +124,7 @@ export const PRODUCTS = [
     "id": "indo-steel",
     "title": "Indo Steel Mat",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "alsoIn": [
       "Cladding"
     ],
@@ -137,8 +145,9 @@ export const PRODUCTS = [
   },
   {
     "id": "sen-grigio-fossil",
-    "title": "Sen Grigio Fossil Mat",
+    "title": "Sen Grigio Fossile Mat",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "A matte stone-look porcelain in mid grey with fine fossil flecks.",
     "image": "/images/client/sen-grigio-fossil-mat.jpg",
     "gallery": [
@@ -152,6 +161,7 @@ export const PRODUCTS = [
     "id": "btec-bois",
     "title": "BTEC Bois Mat",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "A matte wood-look porcelain with natural grain.",
     "image": "/images/client/img-0478.jpg",
     "gallery": [
@@ -168,6 +178,7 @@ export const PRODUCTS = [
     "id": "aux-calcolo-city",
     "title": "Aux Calcolo City",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Limestone-inspired porcelain in soft ivory, available as tile and as a full slab.",
     "image": "/images/client/new/001-aux-calcolo-city-porcelain-tile.jpg",
     "hero": "/images/client/new/000-aux-calcolo-city-install-image-for-photo-carousel.jpg",
@@ -188,6 +199,7 @@ export const PRODUCTS = [
     "id": "aux-travertine-oro",
     "title": "Aux Travertine Oro",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Travertine-inspired porcelain in warm honey tones with soft, flowing veins.",
     "image": "/images/client/new/005-aux-travertine-oro-porcelain-tile.jpg",
     "hero": "/images/client/new/003-aux-travertine-oro-install-image.jpg",
@@ -207,6 +219,7 @@ export const PRODUCTS = [
     "id": "crutec-mud",
     "title": "Crutec Mud Mat",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Concrete-inspired porcelain in a deep, earthy taupe.",
     "image": "/images/client/new/043-crutec-mud-mat-porcelain-tile.jpg",
     "hero": "/images/client/new/042-crutec-mud-mat-install-photo-for-image-carousel.jpg",
@@ -221,6 +234,7 @@ export const PRODUCTS = [
     "id": "dois-blanc",
     "title": "Dois Blanc Mat",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Stone-inspired porcelain in soft white with gentle natural veining.",
     "image": "/images/client/new/045-dois-blanc-mat-porcelain-tile.jpg",
     "hero": "/images/client/new/044-dois-blanc-mat-install-photo-for-image-carousel.jpg",
@@ -235,6 +249,7 @@ export const PRODUCTS = [
     "id": "dois-noir",
     "title": "Dois Noir Mat",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Slate-inspired porcelain in deep charcoal.",
     "image": "/images/client/new/049-dois-noir-mat-porcelain-tile.jpg",
     "hero": "/images/client/new/047-dois-noir-mat-install-photo-for-image-carousel.jpg",
@@ -251,6 +266,7 @@ export const PRODUCTS = [
     "id": "etech-carbon-fiocco",
     "title": "Etech Carbon Fiocco",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "A terrazzo-look porcelain in charcoal, flecked with fine stone chips.",
     "image": "/images/client/new/052-etec-carbon-fiocco-porcelain-tile.jpg",
     "hero": "/images/client/new/051-etec-carbon-fiocco-commercial-install-photo-for-image-carous.jpg",
@@ -265,6 +281,7 @@ export const PRODUCTS = [
     "id": "eux-caramel",
     "title": "EUX Caramel",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Onyx-inspired porcelain with rich caramel and amber banding.",
     "image": "/images/client/new/056-eux-caramel-porcelain-tile.jpg",
     "hero": "/images/client/new/053-eux-caramel-commercial.jpg",
@@ -280,6 +297,7 @@ export const PRODUCTS = [
     "id": "eux-cloudy-bianco",
     "title": "EUX Cloudy Bianco Polished",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Onyx-inspired porcelain in soft white with cloudy grey movement.",
     "image": "/images/client/new/059-eux-cloudy-bianco-polished-porcelain-tile.jpg",
     "hero": "/images/client/new/058-eux-cloudy-bianco-polished-install-photo-for-image-carousel.jpg",
@@ -298,6 +316,7 @@ export const PRODUCTS = [
     "id": "eux-noir-smoke",
     "title": "EUX Noir Smoke",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Onyx-inspired porcelain in smoky black with soft grey swirls.",
     "image": "/images/client/new/062-eux-noir-smoke-porcelain-tile.jpg",
     "hero": "/images/client/new/060-eux-noir-smoke-install-photo-for-image-carousel.jpg",
@@ -312,6 +331,7 @@ export const PRODUCTS = [
     "id": "eux-saggio",
     "title": "EUX Saggio Polished",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Onyx-inspired porcelain banded in sage green and cream.",
     "image": "/images/client/new/063-eux-saggio-mptv-porcelain-tile.jpg",
     "hero": "/images/client/new/067-eux-saggio-install-photo-for-image-carousel.jpg",
@@ -329,6 +349,7 @@ export const PRODUCTS = [
     "id": "indo-avorio",
     "title": "Indo Avorio Mat",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Cement-inspired porcelain in a light, warm ivory.",
     "image": "/images/client/new/099-indo-avorio-mat-porcelain-tile.jpg",
     "hero": "/images/client/new/097-indo-avorio-mat-install-photo-for-image-carousel.jpg",
@@ -346,6 +367,7 @@ export const PRODUCTS = [
     "id": "nat-forest",
     "title": "Nat Forest",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Marble-inspired porcelain with warm brown veining on a sandy ground.",
     "image": "/images/client/new/116-nat-forest-porcelain-tile.jpg",
     "hero": "/images/client/new/115-nat-forest-mptv-install-photo-for-image-carousel.jpg",
@@ -361,6 +383,7 @@ export const PRODUCTS = [
     "id": "onice-bianco-miscela",
     "title": "Onice Bianco Miscela",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Onyx-inspired porcelain in white and soft grey.",
     "image": "/images/client/new/119-onice-bianco-miscela-porcelain-tile.jpg",
     "hero": "/images/client/new/118-onice-bianco-miscela-install-photo-for-image-carousel.jpg",
@@ -375,6 +398,7 @@ export const PRODUCTS = [
     "id": "onice-grigio",
     "title": "Onice Grigio Polished",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Onyx-inspired porcelain in pale grey with soft, layered movement.",
     "image": "/images/client/new/120-onice-grigio-polished-porcelain-tile.jpg",
     "finish": "Polished",
@@ -385,12 +409,14 @@ export const PRODUCTS = [
     "id": "onice-oro",
     "title": "Onice Oro Polished",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Onyx-inspired porcelain in warm gold and amber.",
     "image": "/images/client/new/121-onice-oro-polished-porcelain-tile.jpg",
     "hero": "/images/client/new/122-onice-oro-polished-install-photo-for-image-carousel.jpg",
     "gallery": [
       "/images/client/new/122-onice-oro-polished-install-photo-for-image-carousel.jpg",
-      "/images/client/new/123-onice-oro-polished-install-photo-for-image-carousel.jpg"
+      "/images/client/new/123-onice-oro-polished-install-photo-for-image-carousel.jpg",
+      "/images/client/dec28/21-onice-oro-polished-install-photo-for-image-carousel.jpg"
     ],
     "finish": "Polished",
     "collection": "Onice",
@@ -400,6 +426,7 @@ export const PRODUCTS = [
     "id": "prex-ambra",
     "title": "Prex Ambra Polished",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Marble-inspired porcelain in dark grey with crisp white veins.",
     "image": "/images/client/new/127-prex-ambra-polished-porcelain-tile.jpg",
     "hero": "/images/client/new/173-prex-ambra-polished-instal-photo-for-image-carousel.jpg",
@@ -416,6 +443,7 @@ export const PRODUCTS = [
     "id": "sen-brun",
     "title": "Sen Brun Mat",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Stone-inspired porcelain in a deep, warm brown.",
     "image": "/images/client/new/129-sen-brun-mat-porcelain-tile.jpg",
     "hero": "/images/client/new/128-sen-brun-mat-install-photo-for-image-carousel.jpg",
@@ -430,6 +458,7 @@ export const PRODUCTS = [
     "id": "tiers-nuage",
     "title": "Tiers Nuage Mat",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Stone-inspired porcelain in soft cloud grey.",
     "image": "/images/client/new/165-tiers-nuage-mat-porcelain-tile.jpg",
     "hero": "/images/client/new/164-tiers-nuage-mat-install-photo-for-image-carousel.jpg",
@@ -445,6 +474,7 @@ export const PRODUCTS = [
     "id": "tiers-sable",
     "title": "Tiers Sable Mat",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Stone-inspired porcelain in a light sandy beige.",
     "image": "/images/client/new/169-tiers-sable-mat-porcelain-tile.jpg",
     "hero": "/images/client/new/166-tiers-sable-mat-install-photo-for-image-carousel.jpg",
@@ -461,6 +491,7 @@ export const PRODUCTS = [
     "id": "etoile-illusion",
     "title": "Étoile Illusion Polished",
     "category": "Porcelain Tile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
     "description": "Marble-inspired porcelain in vivid teal-green with copper veining.",
     "image": "/images/client/new/171-toil-illusion-polished-porcelain-tile.jpg",
     "hero": "/images/client/new/170-toil-illusion-polished-install-photo-for-image-carousel.jpg",
@@ -473,6 +504,241 @@ export const PRODUCTS = [
     ],
     "finish": "Polished",
     "collection": "Étoile",
+    "featured": false
+  },
+  {
+    "id": "btec-crema-pietra",
+    "title": "BTEC Crema Pietra Mat",
+    "category": "Porcelain Tile",
+    "description": "Stone-inspired porcelain in soft cream with a quiet, limestone-like texture.",
+    "image": "/images/client/dec28/04-btec-crema-pietra-mat-porcelain-tile.jpg",
+    "hero": "/images/client/dec28/03-btec-crema-pietra-mat-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/dec28/03-btec-crema-pietra-mat-install-photo-for-image-carousel.jpg",
+      "/images/client/dec28/01-btec-crema-pietra-mat-install-photo-for-image-carousel-b.jpg",
+      "/images/client/dec28/02-btec-crema-pietra-mat-install-photo-for-image-carousel-c.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "BTEC",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
+    "featured": false
+  },
+  {
+    "id": "btec-lap-grigio",
+    "title": "BTEC Lap Grigio Mat",
+    "category": "Porcelain Tile",
+    "description": "Stone-inspired porcelain in warm grey, at home on floors, walls and kitchen islands.",
+    "image": "/images/client/dec28/08-btec-lap-grigio-mat-porcelain-tile.jpg",
+    "hero": "/images/client/dec28/05-btec-lap-grigio-mat-install-photo-for-image-carousel-and-dining-room-k.jpg",
+    "gallery": [
+      "/images/client/dec28/05-btec-lap-grigio-mat-install-photo-for-image-carousel-and-dining-room-k.jpg",
+      "/images/client/dec28/06-btec-lap-grigio-mat-install-photo-for-image-carousel.jpg",
+      "/images/client/dec28/07-btec-lap-grigio-mat-kitchen.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "BTEC",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
+    "featured": false
+  },
+  {
+    "id": "classico-statuario",
+    "title": "Classico Statuario Mat",
+    "category": "Porcelain Tile",
+    "description": "Marble-inspired porcelain with a bright white ground and bold grey veining.",
+    "image": "/images/client/dec28/10-classico-statuario-mat-porcelain-tile.jpg",
+    "hero": "/images/client/dec28/09-classico-statuario-mat-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/dec28/09-classico-statuario-mat-install-photo-for-image-carousel.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "Classico",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
+    "featured": false
+  },
+  {
+    "id": "crutec-coal",
+    "title": "Crutec Coal Mat",
+    "category": "Porcelain Tile",
+    "description": "Concrete-inspired porcelain in deep charcoal.",
+    "image": "/images/client/dec28/12-crutec-coal-mat-porcelain-tile.jpg",
+    "hero": "/images/client/dec28/11-crutec-coal-mat-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/dec28/11-crutec-coal-mat-install-photo-for-image-carousel.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "Crutec",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
+    "featured": false
+  },
+  {
+    "id": "etech-deserto-fiocco",
+    "title": "Etech Deserto Fiocco Polished",
+    "category": "Porcelain Tile",
+    "description": "A terrazzo-look porcelain in sandy beige, flecked with fine stone chips.",
+    "image": "/images/client/dec28/13-etec-deserto-fiocco-pol-porcelain-tile.jpg",
+    "hero": "/images/client/dec28/16-etec-deserto-fiocco-polished-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/dec28/16-etec-deserto-fiocco-polished-install-photo-for-image-carousel.jpg",
+      "/images/client/dec28/15-etec-deserto-fiocco-polished-install-photo-for-image-carousel.jpg",
+      "/images/client/dec28/14-etec-deserto-fiocco-polished-bathroom-category.jpg"
+    ],
+    "finish": "Polished",
+    "collection": "Etech",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
+    "featured": false
+  },
+  {
+    "id": "nat-river",
+    "title": "Nat River",
+    "category": "Porcelain Tile",
+    "description": "Stone-inspired porcelain with bold breccia patterning in grey, taupe and cream.",
+    "image": "/images/client/dec28/19-nat-river-mptv-porcelain-tile.jpg",
+    "hero": "/images/client/dec28/17-nat-river-mptv-install-photo-for-image-carousel-and-kitchens.jpg",
+    "gallery": [
+      "/images/client/dec28/17-nat-river-mptv-install-photo-for-image-carousel-and-kitchens.jpg",
+      "/images/client/dec28/18-nat-river-mptv-install-photo-for-image-carousel.jpg"
+    ],
+    "collection": "Nat",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
+    "featured": false
+  },
+  {
+    "id": "onice-argento",
+    "title": "Onice Argento",
+    "category": "Porcelain Tile",
+    "description": "Onyx-inspired porcelain in silver grey with white veining.",
+    "image": "/images/client/dec28/20-onice-argento-mptv-porcelain-tile.jpg",
+    "collection": "Onice",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
+    "featured": false
+  },
+  {
+    "id": "patta-limo",
+    "title": "Patta Limo Mat",
+    "category": "Porcelain Tile",
+    "description": "Stone-inspired porcelain in soft sandy beige with a fine, matte texture.",
+    "image": "/images/client/dec28/25-patta-limo-mat-porcelain-tile.jpg",
+    "hero": "/images/client/dec28/23-patta-limo-mat-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/dec28/23-patta-limo-mat-install-photo-for-image-carousel.jpg",
+      "/images/client/dec28/24-patta-limo-mat-install-photo-for-image-carousel.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "Patta",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
+    "featured": false
+  },
+  {
+    "id": "ptec-bianco-2",
+    "title": "PTEC Bianco 2",
+    "category": "Porcelain Tile",
+    "description": "Stone-inspired porcelain in pale grey with a textured, quartzite-like surface.",
+    "image": "/images/client/dec28/35-ptec-bianco-2-mptv-porcelain-tile.jpg",
+    "hero": "/images/client/dec28/34-ptec-bianco-2-mptv-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/dec28/34-ptec-bianco-2-mptv-install-photo-for-image-carousel.jpg",
+      "/images/client/dec28/33-ptec-bianco-2-mptv-install-photo-for-image-carousel.jpg"
+    ],
+    "collection": "PTEC",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
+    "featured": false
+  },
+  {
+    "id": "sen-brun-polvere",
+    "title": "Sen Brun Polvere Mat",
+    "category": "Porcelain Tile",
+    "description": "Stone-inspired porcelain in deep brown with a soft, even surface.",
+    "image": "/images/client/dec28/37-sen-brun-polvere-mat-porcelain-tile.jpg",
+    "hero": "/images/client/dec28/36-sen-brun-polvere-mat-install-photo-for-image-carousel-and-pool-categor.jpg",
+    "gallery": [
+      "/images/client/dec28/36-sen-brun-polvere-mat-install-photo-for-image-carousel-and-pool-categor.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "Sen",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
+    "featured": false
+  },
+  {
+    "id": "tiers-grigio",
+    "title": "Tiers Grigio Mat",
+    "category": "Porcelain Tile",
+    "description": "Concrete-inspired porcelain in grey with subtle, weathered markings.",
+    "image": "/images/client/dec28/41-tiers-grigio-mat-porcelain-tile.jpg",
+    "hero": "/images/client/dec28/39-tiers-grigio-mat-install-photo-for-image-carousel-and-living-room-cate.jpg",
+    "gallery": [
+      "/images/client/dec28/39-tiers-grigio-mat-install-photo-for-image-carousel-and-living-room-cate.jpg",
+      "/images/client/dec28/40-tiers-grigio-mat-install-photo-for-image-carousel.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "Tiers",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
+    "featured": false
+  },
+  {
+    "id": "tiers-maroon",
+    "title": "Tiers Maroon Mat",
+    "category": "Porcelain Tile",
+    "description": "Concrete-inspired porcelain in warm brown with a softly weathered surface.",
+    "image": "/images/client/dec28/43-tiers-maroon-mat-porcelain-tile.jpg",
+    "hero": "/images/client/dec28/42-tiers-maroon-mat-install-image-for-photo-carousel.jpg",
+    "gallery": [
+      "/images/client/dec28/42-tiers-maroon-mat-install-image-for-photo-carousel.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "Tiers",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
+    "featured": false
+  },
+  {
+    "id": "etoile-symphonie",
+    "title": "Étoile Symphonie Mat",
+    "category": "Porcelain Tile",
+    "description": "Marble-inspired porcelain with dramatic white, gold and charcoal veining.",
+    "image": "/images/client/dec28/47-toil-symphonie-mat-porcelain-tile.jpg",
+    "hero": "/images/client/dec28/45-toil-symphonie-mat-install-photo-for-image-carousel-and-commercial.jpg",
+    "gallery": [
+      "/images/client/dec28/45-toil-symphonie-mat-install-photo-for-image-carousel-and-commercial.jpg",
+      "/images/client/dec28/46-toil-symphonie-mat-install-photo-for-image-carousel-and-commercial-pho.jpg",
+      "/images/client/dec28/44-toil-symphonie-mat-bathroom-category.jpg",
+      "/images/client/new/072-focal-walls-toil-symphonie.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "Étoile",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
+    "featured": false
+  },
+  {
+    "id": "stone-01",
+    "title": "Pietratec Stone 01 Mat",
+    "category": "Porcelain Tile",
+    "description": "Marble-inspired porcelain with a soft white ground and fine grey veining, as tile or large slab.",
+    "image": "/images/client/dec28/32-pietratec-stone-01-mat-porcelain-tile.jpg",
+    "hero": "/images/client/dec28/27-pietratec-stone-01-mat-install-photo-for-image-carousel.jpg",
+    "gallery": [
+      "/images/client/dec28/27-pietratec-stone-01-mat-install-photo-for-image-carousel.jpg",
+      "/images/client/dec28/28-pietratec-stone-01-mat-install-photo-for-image-carousel-b.jpg",
+      "/images/client/dec28/29-pietratec-stone-01-mat-install-photo-for-image-carousel-c.jpg",
+      "/images/client/dec28/26-pietratec-stone-01-mat-porcelain-slab.jpg",
+      "/images/client/new/151-slabs-stone-01.jpg"
+    ],
+    "finish": "Matte",
+    "collection": "Pietratec",
+    "dimensions": "24\" x 48\" · 48\" x 48\"",
+    "alsoIn": [
+      "Slabs"
+    ],
+    "categoryImage": {
+      "Slabs": "/images/client/dec28/26-pietratec-stone-01-mat-porcelain-slab.jpg"
+    },
+    "featured": false
+  },
+  {
+    "id": "sicis-furnishings",
+    "title": "SICIS Furnishings",
+    "category": "Custom Furnishing & Lighting",
+    "description": "Furniture and lighting from SICIS, made to order.",
+    "image": "/images/client/sicis/focal-p353.jpg",
+    "collection": "SICIS",
     "featured": false
   },
   {
@@ -754,13 +1020,6 @@ export const PRODUCTS = [
     "category": "Slabs",
     "description": "Travertine-inspired porcelain slab.",
     "image": "/images/client/new/150-slabs-shake-travertine.jpg"
-  },
-  {
-    "id": "stone-01",
-    "title": "Stone 01",
-    "category": "Slabs",
-    "description": "Stone-inspired porcelain slab.",
-    "image": "/images/client/new/151-slabs-stone-01.jpg"
   },
   {
     "id": "stone-brown",
@@ -1254,4 +1513,17 @@ export const INSPIRATION = [
   { product: "onice-oro", photo: "/images/client/new/122-onice-oro-polished-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
   { product: "dois-noir", photo: "/images/client/new/047-dois-noir-mat-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
   { product: "dois-blanc", photo: "/images/client/new/044-dois-blanc-mat-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "btec-crema-pietra", photo: "/images/client/dec28/03-btec-crema-pietra-mat-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "btec-lap-grigio", photo: "/images/client/dec28/05-btec-lap-grigio-mat-install-photo-for-image-carousel-and-dining-room-k.jpg", focus: "50% 50%" },
+  { product: "classico-statuario", photo: "/images/client/dec28/09-classico-statuario-mat-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "crutec-coal", photo: "/images/client/dec28/11-crutec-coal-mat-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "etech-deserto-fiocco", photo: "/images/client/dec28/16-etec-deserto-fiocco-polished-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "nat-river", photo: "/images/client/dec28/17-nat-river-mptv-install-photo-for-image-carousel-and-kitchens.jpg", focus: "50% 50%" },
+  { product: "patta-limo", photo: "/images/client/dec28/23-patta-limo-mat-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "ptec-bianco-2", photo: "/images/client/dec28/34-ptec-bianco-2-mptv-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
+  { product: "sen-brun-polvere", photo: "/images/client/dec28/36-sen-brun-polvere-mat-install-photo-for-image-carousel-and-pool-categor.jpg", focus: "50% 50%" },
+  { product: "tiers-grigio", photo: "/images/client/dec28/39-tiers-grigio-mat-install-photo-for-image-carousel-and-living-room-cate.jpg", focus: "50% 50%" },
+  { product: "tiers-maroon", photo: "/images/client/dec28/42-tiers-maroon-mat-install-image-for-photo-carousel.jpg", focus: "50% 50%" },
+  { product: "etoile-symphonie", photo: "/images/client/dec28/45-toil-symphonie-mat-install-photo-for-image-carousel-and-commercial.jpg", focus: "50% 50%" },
+  { product: "stone-01", photo: "/images/client/dec28/27-pietratec-stone-01-mat-install-photo-for-image-carousel.jpg", focus: "50% 50%" },
 ];

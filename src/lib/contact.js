@@ -1,7 +1,7 @@
 // Contact details shown in the footer and on the Contact page.
-// From Lesley's email signature (Dec 2026). Email is Wendy's — confirm a general inbox with Curate Tile.
+// From Lesley's email signature (Dec 2026). General inbox per Lesley's text, 12/28/26.
 export const CONTACT = {
-  email: 'wendy@curatetile.com',
+  email: 'info@curatetile.com',
   phone: '(248) 310-3792',
   locationShort: 'Troy, Michigan',
   addressLines: ['Curate Tile & Design', '1699 Stutz Drive', 'Troy, MI 48084'],

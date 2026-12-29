@@ -6,6 +6,8 @@ const client = (name, alt) => ({ src: `/images/client/${name}.jpg`, alt });
 const sicis = (file, alt) => ({ src: `/images/client/sicis/${file}.jpg`, alt });
 // New labeled photos from the shared Drive folder (Dec 2026).
 const nw = (file, alt) => ({ src: `/images/client/new/${file}.jpg`, alt });
+// Lesley's labeled photos from Dec 28.
+const d28 = (file, alt) => ({ src: `/images/client/dec28/${file}.jpg`, alt });
 const range = (prefix, nums, alt) => nums.map((n) => client(n === 1 ? prefix : `${prefix}-${n}`, alt));
 const nums = (a, b, skip = []) => Array.from({ length: b - a + 1 }, (_, i) => a + i).filter((n) => !skip.includes(n));
 
@@ -26,6 +28,8 @@ export const BATHROOMS = [
   sicis('bath-p82', "SICIS Elisyan Bath Collection — bath"),
   sicis('bath-p135', "SICIS Orientale — mosaic dressing room"),
   sicis('bath-p139', "SICIS Papillons — butterfly mosaic bathroom"),
+  d28('14-etec-deserto-fiocco-polished-bathroom-category', "Etech Deserto Fiocco Polished — bathroom"),
+  d28('44-toil-symphonie-mat-bathroom-category', "Étoile Symphonie Mat — shower"),
 ];
 
 export const COMMERCIAL = [
@@ -43,6 +47,9 @@ export const COMMERCIAL = [
   sicis('bath-p141', "SICIS Vetrite Papiro Rust — lobby"),
   sicis('focal-p248', "SICIS Jakuchu — mosaic gallery hall"),
   sicis('com-p28', "SICIS Cosmati — mosaic floor"),
+  d28('45-toil-symphonie-mat-install-photo-for-image-carousel-and-commercial', "Étoile Symphonie Mat — corridor"),
+  d28('46-toil-symphonie-mat-install-photo-for-image-carousel-and-commercial-pho', "Étoile Symphonie Mat — patterned floor"),
+  sicis('focal-p38', "SICIS Gem Glass mosaic — commercial"),
 ];
 
 export const POOLS = [
@@ -56,6 +63,7 @@ export const POOLS = [
   client('pools-6', "Curate Tile pool installation"),
   sicis('bath-p101', "SICIS Flower Power — mosaic spa pool"),
   sicis('pool-p10', "SICIS marine installation — yacht pool"),
+  d28('36-sen-brun-polvere-mat-install-photo-for-image-carousel-and-pool-categor', "Sen Brun Polvere Mat — indoor pool"),
 ];
 
 export const STATEMENT_WALLS = [
@@ -73,6 +81,8 @@ export const STATEMENT_WALLS = [
   sicis('focal-p190', "SICIS Flower Power — lily mosaic wall"),
   sicis('floor-p58', "SICIS Flower Power — orchid mosaic floor"),
   sicis('floor-p149', "SICIS Wonderful — patterned mosaic floor"),
+  sicis('focal-p285', "SICIS mosaic — focal wall"),
+  sicis('focal-p81', "SICIS slabs — focal wall"),
 ];
 
 export const KITCHENS = [
@@ -85,6 +95,10 @@ export const KITCHENS = [
   nw('103-kitchen-aux-travertine-oro', "Aux Travertine Oro — dining niche"),
   nw('102-kitchens-yamuna', "Yamuna — kitchen counter and backsplash"),
   sicis('floor-p42', "SICIS Cosmati — dining room floor"),
+  d28('07-btec-lap-grigio-mat-kitchen', "BTEC Lap Grigio Mat — kitchen island"),
+  d28('05-btec-lap-grigio-mat-install-photo-for-image-carousel-and-dining-room-k', "BTEC Lap Grigio Mat — dining room"),
+  d28('17-nat-river-mptv-install-photo-for-image-carousel-and-kitchens', "Nat River — kitchen"),
+  sicis('focal-p150', "SICIS slabs — kitchen and dining"),
 ];
 
 export const OUTDOOR = [
@@ -113,6 +127,9 @@ export const ART = [
   sicis('focal-p38', "SICIS Art Couture — painted dome ceiling"),
   sicis('com-p28', "SICIS Cosmati — mosaic floor"),
   sicis('floor-p43', "SICIS Cosmati — mosaic floor and staircase"),
+  sicis('focal-p190', "SICIS Flower Power — lily mosaic wall"),
+  sicis('focal-p186', "SICIS Flower Power — floral mosaic wall"),
+  sicis('focal-p81', "SICIS slabs — art wall"),
 ];
 
 export const LIVING_ROOMS = [
@@ -133,6 +150,8 @@ export const LIVING_ROOMS = [
   sicis('focal-p420', "SICIS Wonderful — living room"),
   sicis('floor-p51', "SICIS Cosmati — living room floor"),
   sicis('floor-p101', "SICIS SiciStone — furnishings"),
+  d28('39-tiers-grigio-mat-install-photo-for-image-carousel-and-living-room-cate', "Tiers Grigio Mat — great room"),
+  sicis('focal-p122', "SICIS slabs — great room"),
 ];
 
 export const STAIRS = [
